@@ -1,0 +1,959 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Portfólio Lúcia Penido 2025–2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>@page { size:A4; margin:12mm 13mm 15mm 13mm; }
+@page full { margin:0; }
+:root { --navy:#183149; --navy2:#0F2236; --orange:#F18407; --od:#B85F00; --ink2:#4E5F73; --line:#DCE3EB; --soft:#E7EEF6; --bg:#F3F6F9; --H:270mm; }
+* { box-sizing:border-box; }
+html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { margin:0; font:9.6pt/1.48 "Source Serif 4",Georgia,serif; color:var(--navy); }
+h1,h2,h3,h4,h5 { font-family:"Montserrat",sans-serif; margin:0; line-height:1.15; }
+p { margin:0 0 2.2mm; }
+img { display:block; object-fit:cover; width:100%; height:100%; }
+.mono { font-family:"Montserrat",sans-serif; letter-spacing:.12em; text-transform:uppercase; font-size:7.4pt; }
+.kick { color:var(--od); }
+.rule { height:1.2mm; width:22mm; background:var(--orange); border-radius:1mm; margin:3.5mm 0 5mm; }
+.prose p, .x, .ftl p, .card p, .steps p { text-align:justify; hyphens:auto; text-wrap:pretty; }
+
+/* páginas compostas */
+.page { break-before:page; height:var(--H); overflow:hidden; position:relative; }
+.page.flow { display:flex; flex-direction:column; }
+.page.two { display:grid; grid-template-rows:1fr 1fr; gap:7mm; }
+.page.two .mod + .mod { border-top:1px solid var(--line); padding-top:6mm; }
+.h { font-size:25pt; font-weight:600; margin-top:1.5mm; }
+.h.s { font-size:16pt; margin:1.5mm 0 4mm; }
+.lead-p { font-size:11pt; color:var(--ink2); line-height:1.5; }
+.narrow { max-width:150mm; }
+.mini { font:600 7.6pt "Montserrat",sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--od); margin:0 0 2.5mm; }
+.note { font-size:8.4pt; color:var(--ink2); margin-bottom:3mm; }
+.cols2 { display:grid; grid-template-columns:1.15fr 1fr; gap:9mm; }
+.cols2.top { align-items:start; }
+
+/* CAPA */
+.cover { page:full; width:210mm; height:297mm; position:relative; overflow:hidden; background:#fff; break-after:page; }
+.cover .bg { position:absolute; inset:auto 0 0 0; height:150mm; }
+.cover .veil { position:absolute; left:0; right:0; bottom:0; height:150mm; background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 30%,rgba(15,34,54,.15) 70%,rgba(15,34,54,.9) 100%); }
+.cover .flower { position:absolute; right:-40mm; top:-34mm; width:150mm; height:150mm; opacity:.85; }
+.cover .top { position:relative; padding:16mm 18mm 0; display:flex; gap:6mm; align-items:center; }
+.cover .top img { height:10mm; width:auto; object-fit:contain; }
+.cover .top span { color:var(--ink2); border-left:1px solid var(--line); padding-left:5mm; }
+.cover .title { position:relative; padding:20mm 18mm 0; }
+.cover h1 { font-size:46pt; font-weight:600; letter-spacing:-.01em; margin-top:4mm; line-height:1.02; }
+.cover h1 em { display:block; font-style:italic; font-weight:400; color:var(--orange); margin-top:2mm; }
+.cover .sub { font-size:12pt; color:var(--ink2); max-width:128mm; margin-top:7mm; text-align:left; }
+.cover .mosaic { position:absolute; right:18mm; top:104mm; width:62mm; display:grid; grid-template-columns:1fr 1fr; gap:2.5mm; }
+.cover .mosaic img { height:30mm; border-radius:2mm; box-shadow:0 2mm 6mm rgba(15,34,54,.25); }
+.cover .foot { position:absolute; left:0; right:0; bottom:0; padding:10mm 18mm; color:#fff; display:flex; justify-content:space-between; align-items:flex-end; }
+.cover .foot b { font-family:"Montserrat",serif; font-size:14pt; }
+.cover .foot span { color:#DCE6F0; font-size:9pt; text-align:right; }
+
+/* números, sumário, objetivos */
+.nums { display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin-bottom:6mm; }
+.num { background:var(--bg); border-radius:2mm; padding:4mm; }
+.num b { display:block; font:600 21pt "Montserrat",serif; color:var(--od); line-height:1.1; }
+.num span { font-size:8.3pt; color:var(--ink2); }
+.toc { list-style:none; padding:0; margin:0; counter-reset:t; }
+.toc li { counter-increment:t; padding:1.7mm 0; border-top:1px solid var(--line); display:flex; gap:4mm; font-size:9.6pt; }
+.toc li::before { content:counter(t,decimal-leading-zero); font:500 8pt "Montserrat",sans-serif; color:var(--od); padding-top:.6mm; }
+.obj { padding-left:5mm; margin:0; }
+.obj li { margin-bottom:2mm; text-align:justify; }
+.howto { margin-top:auto; background:var(--soft); border-radius:2.5mm; padding:5mm 6mm; }
+.howgrid { display:grid; grid-template-columns:repeat(4,1fr); gap:5mm; align-items:start; }
+.howgrid p { font-size:8.2pt; color:var(--ink2); margin:1.5mm 0 0; }
+.tg { font:600 7pt "Montserrat"; letter-spacing:.05em; color:var(--ink2); }
+
+/* mapa */
+.bar { display:grid; grid-template-columns:40mm 1fr 7mm; gap:3mm; align-items:center; padding:1.7mm 0; font-size:9pt; }
+.bt { background:var(--bg); height:4.5mm; border-radius:1mm; overflow:hidden; }
+.bt i { display:block; height:100%; background:var(--navy); }
+.bar b { text-align:right; }
+table.matrix { width:100%; border-collapse:separate; border-spacing:1.5mm; font-size:8.6pt; margin-top:1mm; flex:1; }
+.matrix th { font-weight:600; text-align:left; color:var(--navy); }
+.matrix tr:first-child th { text-align:center; font:500 7pt "Montserrat",sans-serif; text-transform:uppercase; letter-spacing:.05em; color:var(--ink2); }
+.matrix td { padding:0; height:13mm; }
+.matrix td span { display:flex; align-items:center; justify-content:center; height:100%; border-radius:1.5mm; font:600 11pt "Montserrat"; background:rgba(24,49,73,calc(.06 + var(--a)*.88)); color:#fff; }
+.matrix td span:empty { background:var(--bg); }
+
+/* projetos */
+.cards { flex:1; display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:repeat(3,1fr); gap:4mm; min-height:0; }
+.card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:2.5mm; overflow:hidden; color:inherit; text-decoration:none; min-height:0; }
+.card img { flex:1; min-height:0; }
+.card div { padding:3mm 3.5mm 3.5mm; flex:none; }
+.card h4 { font-size:11.5pt; margin-bottom:1mm; }
+.card p { font-size:8.3pt; color:var(--ink2); margin:0; }
+
+/* aberturas */
+.opener, .feira { page:full; width:210mm; height:297mm; break-before:page; position:relative; overflow:hidden; display:flex; flex-direction:column; }
+.opener.dark { background:var(--navy); color:#fff; }
+.op-in { padding:22mm 18mm 8mm; flex:1; }
+.opener .kick { color:var(--orange); }
+.opener h2.yn { font-size:120pt; font-style:italic; font-weight:400; color:var(--orange); line-height:.95; margin:6mm 0 4mm; }
+.opener .lead { font-size:12.5pt; color:#C9D3DE; max-width:150mm; line-height:1.5; }
+.mlist { list-style:none; padding:0; margin:9mm 0 0; columns:2; column-gap:10mm; }
+.mlist li { break-inside:avoid; display:grid; grid-template-columns:22mm 9mm 1fr; gap:2mm; padding:2.4mm 0; border-top:1px solid rgba(255,255,255,.15); font-size:8.6pt; align-items:baseline; }
+.mlist .mono { color:var(--orange); }
+.mlist b { font:600 13pt "Montserrat"; }
+.mlist em { font-style:normal; color:#AFC0D2; font-size:8pt; line-height:1.35; }
+.op-strip { height:80mm; display:grid; gap:1.5mm; flex:none; }
+.op-strip.n4 { grid-template-columns:2fr 1fr 1fr 1.3fr; }
+
+/* módulos */
+.mod { display:flex; flex-direction:column; min-height:0; height:100%; }
+.mod header { display:flex; align-items:center; gap:3mm; margin-bottom:2.2mm; }
+.date { font:500 8.3pt "Montserrat",sans-serif; color:#fff; background:var(--orange); border-radius:1mm; padding:.7mm 1.8mm; }
+.when { font:500 7.2pt "Montserrat",sans-serif; text-transform:uppercase; letter-spacing:.12em; color:var(--ink2); }
+.tags { margin-left:auto; font:600 6.8pt "Montserrat"; text-transform:uppercase; letter-spacing:.06em; color:var(--ink2); text-align:right; }
+.mod h3 { font-size:15.5pt; font-weight:600; margin-bottom:1.8mm; }
+.mod.big h3 { font-size:20pt; }
+.mod .x { font-size:9.6pt; margin-bottom:2mm; }
+.mod.big .x { font-size:10.3pt; }
+.row { display:grid; grid-template-columns:1fr 38mm; gap:3mm; margin:1mm 0 1.6mm; }
+.foco { background:var(--soft); border-left:1mm solid var(--orange); border-radius:0 1.5mm 1.5mm 0; padding:1.8mm 3mm; font-size:8.6pt; margin:0; }
+.foco b, .grp b { display:block; font:600 6.8pt "Montserrat",sans-serif; text-transform:uppercase; letter-spacing:.1em; color:var(--od); margin-bottom:.4mm; }
+.foco.s { padding:1.5mm 2.5mm; font-size:8pt; }
+.grp { background:var(--bg); border-radius:1.5mm; padding:1.8mm 3mm; font-size:8.4pt; margin:0; }
+.who { font-size:8.4pt; color:var(--ink2); margin:0 0 1.6mm; }
+.mod blockquote, .ftl blockquote { margin:1mm 0 2mm; padding:2mm 4mm; background:var(--soft); border-left:1mm solid var(--orange); font:italic 10pt "Montserrat",serif; }
+blockquote cite { display:block; font:normal 7.8pt "Montserrat"; color:var(--ink2); margin-top:.8mm; }
+table.li { width:100%; border-collapse:collapse; font-size:8.8pt; margin:0 0 2mm; }
+table.li th { text-align:left; width:44mm; padding:1.3mm 3mm 1.3mm 0; border-top:1px dashed var(--line); vertical-align:top; }
+table.li td { padding:1.3mm 0; border-top:1px dashed var(--line); color:var(--ink2); }
+.mosaic { flex:1; min-height:0; display:grid; gap:2mm; margin-top:1.5mm; }
+.mosaic .t { margin:0; position:relative; border-radius:1.8mm; overflow:hidden; background:var(--bg); min-height:0; }
+.mosaic.m1 { grid-template-columns:1fr; }
+.mosaic.m2 { grid-template-columns:1fr 1fr; }
+.mosaic.m3 { grid-template-columns:2fr 1fr; grid-template-rows:1fr 1fr; }
+.mosaic.m3 .t:first-child { grid-row:span 2; }
+.mosaic.m4 { grid-template-columns:2fr 1fr 1fr; grid-template-rows:1fr 1fr; }
+.mosaic.m4 .t:first-child { grid-row:span 2; }
+.mosaic.m4 .t:last-child { grid-column:span 2; }
+.mosaic.m5 { grid-template-columns:2fr 1fr 1fr; grid-template-rows:1fr 1fr; }
+.mosaic.m5 .t:first-child { grid-row:span 2; }
+.mosaic.m6.full { grid-template-columns:repeat(3,1fr); grid-template-rows:1fr 1fr 1fr; }
+.mosaic.m6.full .t:first-child { grid-column:span 2; grid-row:span 2; }
+.mosaic.m5.full .t:first-child, .mosaic.m4.full .t:first-child { grid-row:span 2; }
+.play { position:absolute; left:2mm; bottom:2mm; background:rgba(15,34,54,.85); color:#fff; font:600 7pt "Montserrat"; padding:.8mm 2mm; border-radius:3mm; letter-spacing:.04em; }
+.play.s { position:static; display:inline-block; }
+.mod footer { flex:none; min-height:3.5mm; margin-top:1.2mm; }
+.more { font-size:7.6pt; color:var(--ink2); font-style:italic; }
+
+/* feira */
+.feira { background:var(--navy2); color:#fff; }
+.feira .bg { position:absolute; inset:0; opacity:.22; }
+.feira .veil { position:absolute; inset:0; background:linear-gradient(180deg,rgba(15,34,54,.7),rgba(15,34,54,.95)); }
+.fin { position:relative; padding:20mm 18mm 16mm; display:flex; flex-direction:column; height:100%; }
+.feira .kick { color:var(--orange); }
+.feira h2 { font-size:36pt; font-weight:600; margin-top:2mm; }
+.feira .lead { color:#D5DEE8; font-size:11pt; line-height:1.5; max-width:165mm; text-align:justify; }
+.feira table { width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 5mm; }
+.feira th { text-align:left; width:24mm; color:var(--orange); font:500 7.4pt "Montserrat",sans-serif; text-transform:uppercase; letter-spacing:.06em; padding:2.4mm 3mm 2.4mm 0; vertical-align:top; border-top:1px solid rgba(255,255,255,.18); }
+.feira td { padding:2.4mm 3mm 2.4mm 0; vertical-align:top; border-top:1px solid rgba(255,255,255,.18); color:#E4EAF1; }
+.feira td b { display:block; font:600 10.5pt "Montserrat"; color:#fff; }
+.feira td span { font-size:8pt; color:#AFC0D2; }
+.feira td:nth-child(2) { width:58mm; }
+blockquote.dk { margin:0 0 5mm; padding:3mm 5mm; border-left:1mm solid var(--orange); background:rgba(255,255,255,.06); font:italic 13pt "Montserrat"; }
+blockquote.dk cite { color:#AFC0D2; }
+.fgrid { flex:1; min-height:0; display:grid; grid-template-columns:1fr 1.5fr 1.5fr 1fr; gap:2mm; }
+.fgrid img { border-radius:2mm; }
+.fgrid img:first-child, .fgrid img:last-child { object-fit:cover; object-position:top; }
+
+/* percurso */
+.ftl { list-style:none; padding:0; margin:2mm 0 0; columns:2; column-gap:9mm; column-fill:auto; flex:1; min-height:0; }
+.ftl > li { break-inside:avoid; position:relative; padding:0 0 3.2mm 5mm; border-left:.5mm solid var(--line); margin-left:1.5mm; }
+.ftl > li::before { content:""; position:absolute; left:-1.6mm; top:1mm; width:2.6mm; height:2.6mm; border-radius:50%; background:var(--orange); }
+.ftl .date { font-size:7.4pt; }
+.ftl h4 { font-size:10.6pt; margin:1.4mm 0 .8mm; }
+.ftl p { font-size:8.5pt; color:var(--ink2); margin-bottom:1mm; }
+.ftl .sub { padding-left:4mm; margin:0 0 1mm; font-size:8pt; color:var(--ink2); }
+.ftl blockquote { font-size:9pt; }
+
+/* resultados */
+.results { display:flex; flex-direction:column; gap:3.5mm; }
+.ry h4 { font-size:11pt; margin-bottom:1.2mm; }
+.rb { display:grid; grid-template-columns:30mm 1fr 30mm; gap:3mm; align-items:center; font-size:8.4pt; padding:.8mm 0; }
+.rt { position:relative; height:5.5mm; background:var(--bg); border-radius:1mm; overflow:hidden; }
+.rt i { position:absolute; left:0; top:0; bottom:0; border-radius:1mm; }
+.rt .was { background:#C7D2DE; }
+.rt .now { top:1.6mm; bottom:1.6mm; }
+.up { background:var(--navy); } b.up { background:none; color:var(--navy); }
+.down { background:#C0392B; } b.down { background:none; color:#C0392B; }
+.rb b { font-weight:600; text-align:right; font-variant-numeric:tabular-nums; }
+.legend { font-size:7.8pt; color:var(--ink2); display:flex; gap:4mm; align-items:center; }
+.legend i { display:inline-block; width:5mm; height:2.4mm; border-radius:.6mm; margin-right:-2.5mm; }
+.legend i.was { background:#C7D2DE; }
+.steps { flex:1; display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:1fr 1fr; gap:4mm; min-height:0; }
+.steps div { background:var(--bg); border-radius:2.5mm; padding:5mm; position:relative; }
+.steps b { font:600 22pt "Montserrat"; color:var(--orange); line-height:1; }
+.steps h5 { font-size:11pt; margin:2mm 0 1.5mm; }
+.steps p { font-size:8.8pt; color:var(--ink2); margin:0; }
+
+/* pessoas e vozes */
+.people { columns:3; column-gap:8mm; }
+.pg { break-inside:avoid; margin-bottom:5mm; }
+.pg h4 { font:600 7.4pt "Montserrat",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--od); margin-bottom:1.5mm; }
+.pg ul { list-style:none; margin:0; padding:0; }
+.pg li { padding:1.4mm 0; border-top:1px solid var(--line); display:flex; flex-direction:column; }
+.pg li b { font-family:"Montserrat",serif; font-size:9.6pt; }
+.pg li span { font-size:8pt; color:var(--ink2); }
+.voices { flex:none; display:grid; grid-template-columns:1fr 1fr 1fr; grid-auto-rows:1fr; gap:4mm; min-height:0; }
+.voices figure { margin:0; background:var(--soft); border-radius:2.5mm; padding:5mm; display:flex; flex-direction:column; justify-content:space-between; }
+.voices p { font:italic 10.5pt/1.4 "Montserrat",serif; }
+.voices figcaption { font-size:8pt; color:var(--ink2); }
+
+/* formação */
+.qs { padding-left:0; list-style:none; counter-reset:q; margin:2mm 0 6mm; }
+.qs li { counter-increment:q; display:grid; grid-template-columns:11mm 1fr; padding:3mm 0; border-top:1px solid var(--line); font-size:10.2pt; text-align:justify; }
+.qs li::before { content:counter(q); font:600 18pt "Montserrat"; color:var(--orange); line-height:1; }
+.ficha { flex:1; display:flex; flex-direction:column; border:1.2px solid var(--navy); border-radius:2.5mm; padding:5mm 6mm; min-height:0; }
+.ficha h4 { font-size:13pt; }
+.ficha table { flex:1; width:100%; border-collapse:collapse; }
+.ficha th { width:52mm; text-align:left; font-size:8.8pt; font-weight:600; padding:2mm 3mm 2mm 0; border-top:1px solid var(--line); vertical-align:top; }
+.ficha td { border-top:1px solid var(--line); border-left:1px dashed var(--line); }
+
+/* fim */
+table.press { width:100%; border-collapse:collapse; font-size:9pt; }
+table.press th { text-align:left; width:24mm; padding:2mm 3mm 2mm 0; border-top:1px solid var(--line); font:500 8pt "Montserrat",sans-serif; color:var(--ink2); vertical-align:top; }
+table.press td { padding:2mm 0; border-top:1px solid var(--line); }
+table.press td span { font-size:7.8pt; color:var(--ink2); word-break:break-all; }
+.credits { margin-top:6mm; padding:6mm; background:var(--bg); border-radius:2.5mm; font-size:9pt; }
+.credits p { text-align:justify; }
+.credits img { height:9mm; width:auto; object-fit:contain; margin-bottom:3mm; }
+.endmosaic { flex:1; min-height:0; margin-top:6mm; display:grid; grid-template-columns:2fr 1fr 1fr 1.4fr; gap:2mm; }
+.endmosaic img { border-radius:2mm; }
+
+/* ===== v3 ===== */
+@page { @bottom-left { content:"Portfólio Lúcia Penido 2025–2026 · FLUPP"; font:7.5pt "Montserrat",sans-serif; color:#4E5F73; } @bottom-right { content:counter(page); font:600 7.5pt "Montserrat",sans-serif; color:#183149; } }
+@page full { @bottom-left { content:none; } @bottom-right { content:none; } }
+body { font-size:10pt; font-weight:400; }
+.prose p, .x, .ftl p { hyphenate-limit-chars:7 3 3; hyphenate-limit-lines:2; }
+.card p, .steps p, .credits p, .howgrid p { text-align:left; hyphens:manual; }
+.mod .x { font-size:9.8pt; } .mod.big .x { font-size:10.4pt; }
+.tags, .foco b, .grp b, .when { font-size:7.5pt; }
+.who, .more { font-size:8pt; }
+.foco { font-size:8.8pt; } .grp { font-size:8.6pt; }
+.row.one { grid-template-columns:1fr; }
+.mosaic .t.fit, .side .t.fit { background:#EEF2F6; }
+.mosaic .t.fit img, img.fit { object-fit:contain; }
+/* módulo lateral (só vídeo) */
+.mod.side { display:grid; grid-template-columns:1fr 52mm; gap:6mm; }
+.mod.side.big { grid-template-columns:1fr 1fr; }
+.side .sl { display:flex; flex-direction:column; min-height:0; }
+.side .tags.l { margin:0 0 2mm; text-align:left; display:block; }
+.side .txt { flex:1; }
+.sv { display:grid; gap:2mm; min-height:0; }
+.sv.n2 { grid-template-columns:1fr 1fr; }
+.sv .t { margin:0; position:relative; border-radius:1.8mm; overflow:hidden; background:#0F2236; }
+.sv .t img { object-fit:cover; }
+/* sumário com páginas */
+.toc li { justify-content:space-between; }
+.toc li span { flex:1; }
+.toc li i { font-style:normal; font:500 8.4pt "Montserrat",sans-serif; color:var(--ink2); }
+/* matriz compacta */
+.matrix td { height:9.5mm; }
+.matrix td span { font-size:10pt; }
+.matrix td span.lt { color:var(--navy); }
+table.matrix { flex:none; }
+.themes { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:3mm; flex:1; align-content:stretch; }
+.themes div { background:var(--bg); border-radius:2mm; padding:3.5mm; font-size:8.4pt; color:var(--ink2); }
+.themes b { display:block; font:600 10pt "Montserrat"; color:var(--navy); margin-bottom:1mm; }
+/* aberturas de ano */
+.mlist { columns:2; }
+.mlist.c1 { columns:2; }
+.mlist li { grid-template-columns:20mm 8mm 1fr; padding:2.2mm 0; }
+.mlist em { display:flex; flex-direction:column; gap:.6mm; font-size:8.4pt; color:#C9D3DE; }
+.mlist em i { font-style:normal; }
+.op-strip { height:72mm; }
+/* feira */
+.fgrid { grid-template-columns:1.1fr 1.4fr 1fr; grid-template-rows:1fr 1fr; }
+.fgrid img:first-child { grid-row:span 2; background:#fff; border-radius:2mm; object-fit:contain; object-position:center; }
+.fgrid img:last-child { object-fit:cover; object-position:center; }
+.feira td span { font-size:8pt; }
+/* percurso 2026 e ciclo */
+.cycle { flex:none; margin-top:4mm; background:var(--soft); border-radius:2.5mm; padding:5mm 6mm; }
+.cy { display:grid; grid-template-columns:repeat(5,1fr); gap:3mm; margin-bottom:4mm; }
+.cy div { background:#fff; border-radius:2mm; padding:3.5mm; position:relative; }
+.cy div:not(:last-child)::after { content:"→"; position:absolute; right:-3mm; top:40%; color:var(--orange); font-weight:700; }
+.cy b { font:600 16pt "Montserrat"; color:var(--orange); }
+.cy h5 { font-size:10.5pt; margin:1mm 0; }
+.cy p { font-size:8pt; color:var(--ink2); margin:0; }
+.cycle blockquote { margin:0; padding:2mm 4mm; background:#fff; border-left:1mm solid var(--orange); font:italic 11pt "Montserrat"; }
+/* resultados */
+.results { gap:2.2mm; }
+.ry { display:grid; grid-template-columns:18mm 1fr; gap:3mm; align-items:center; border-top:1px solid var(--line); padding-top:1.6mm; }
+.ry h4 { font-size:10.5pt; margin:0; grid-row:span 2; }
+.rb { grid-template-columns:34mm 1fr 34mm; padding:.4mm 0; font-size:8.6pt; }
+.rt { height:5mm; }
+.rt u { position:absolute; top:-.5mm; bottom:-.5mm; width:.7mm; background:var(--orange); text-decoration:none; }
+.rb b small { font-size:8pt; }
+.legend { margin-top:1mm; font-size:8pt; }
+.legend u { display:inline-block; width:.8mm; height:3.5mm; background:var(--orange); margin-right:-2.5mm; }
+table.plan { width:100%; border-collapse:collapse; font-size:8.8pt; flex:1; }
+.plan th { text-align:left; font:600 7.5pt "Montserrat",sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--od); padding:2mm 3mm 2mm 0; border-bottom:.5mm solid var(--navy); }
+.plan td { padding:2.2mm 3mm 2.2mm 0; border-bottom:1px solid var(--line); vertical-align:top; color:var(--ink2); }
+.plan td:first-child { color:var(--navy); width:48%; }
+.plan td b { color:var(--navy); }
+/* vozes */
+.voices { grid-template-columns:1fr 1fr 1fr; grid-auto-rows:auto; }
+.voices figure { padding:4mm; gap:3mm; }
+.voices p { font-size:10.5pt; }
+.bar { padding:1.2mm 0; }
+.cols2.top .prose p { margin-bottom:1.6mm; }
+.themes div { padding:2.6mm 3mm; }
+table.plan { font-size:8.5pt; }
+.plan td { padding:1.6mm 3mm 1.6mm 0; }
+.results { gap:1.6mm; }
+.opener h2.yn { font-size:84pt; margin:4mm 0 3mm; }
+.op-in { padding:18mm 16mm 6mm; }
+.mlist { columns:3; column-gap:7mm; margin-top:6mm; }
+.mlist li { grid-template-columns:1fr; gap:.5mm; padding:2mm 0; }
+.mlist li > span.mono { display:inline; } .mlist li > b { font-size:11pt; }
+.mlist em { font-size:7.8pt; line-height:1.3; }
+.op-strip { height:62mm; }
+.end .endmosaic { flex:1; }
+.endmosaic { flex:1 1 0; grid-template-rows:100%; }
+/* ===== v4 ===== */
+.mosaic.v3 { grid-template-columns:repeat(3,1fr); grid-template-rows:1fr; }
+.mosaic.v3 .t img { object-fit:cover; object-position:center 45%; transform:scale(1.18); }
+.hg { flex:1; min-height:0; display:grid; grid-template-columns:1fr 62mm; gap:6mm; }
+.hg.n2 { grid-template-columns:1fr 52mm 52mm; }
+.hg .t.card { margin:0; border-radius:2mm; overflow:hidden; background:#fff; border:1px solid var(--line); }
+.hg .t.card img { object-fit:contain; }
+.pfoot { position:absolute; left:13mm; right:13mm; bottom:6mm; display:flex; justify-content:space-between; font:7.5pt "Montserrat",sans-serif; color:rgba(255,255,255,.75); z-index:3; }
+.pfoot b { color:#fff; }
+.opener .op-strip { margin:0 13mm 16mm; border-radius:2mm; overflow:hidden; height:70mm; }
+.mlist { columns:4; column-gap:6mm; }
+.feira .fgrid { display:grid; grid-template-columns:72mm 1fr; gap:6mm; flex:1; min-height:0; margin-bottom:6mm; }
+.feira img.poster { width:100%; height:auto; max-height:100%; object-fit:contain; align-self:start; border-radius:2mm; }
+.fside { display:flex; flex-direction:column; min-height:0; }
+.fside p { color:#D5DEE8; font-size:9.5pt; text-align:left; }
+.fp { flex:1; min-height:0; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:2mm; }
+.fp img { border-radius:2mm; }
+.fp img.fit { object-fit:contain; background:rgba(255,255,255,.06); }
+.ftl.bal { column-fill:balance; flex:none; }
+.end .voices { grid-template-columns:1fr 1fr; }
+.end .voices p { font-size:12pt; }
+.hg.n2 { grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; }
+.hg.n2 .txt { grid-column:span 2; }
+.opener .op-in { flex:none; }
+.opener .op-strip { flex:1; min-height:70mm; height:auto; }
+.end .voices p { font-size:13pt; }
+.end .voices figure { padding:6mm; }
+.mlist li { break-inside:auto; } .opener .op-strip { min-height:80mm; }
+/* ===== v5: sem tons rosados ===== */
+.grp { background:#fff; border:1px solid var(--line); }
+.voices figure { background:var(--soft); border-top:1mm solid var(--navy); }
+.voices figcaption b { color:var(--navy); }
+.cy div { border:1px solid var(--line); }
+.foco b, .grp b { color:var(--navy); }
+.mini, .kick { color:#A65400; }
+.down { background:#B85F00; } b.down { color:#B85F00; }
+.rt u { background:#0F2236; box-shadow:0 0 0 .3mm #fff; }
+.legend u { background:#0F2236; }
+
+/* ===== v7 · identidade FLUPP: azul-marinho + laranja, Montserrat + Source Serif ===== */
+:root { --navy:#183149; --orange:#F18407; --od:#C96A00; --ink2:#46596E; --line:#D5DDE6; --soft:#EDF1F5; --bg:#F4F6F8; }
+body { font:9.7pt/1.45 "Source Serif 4",Georgia,serif; color:#1B2B3C; }
+h1,h2,h3,h4,h5 { font-family:"Montserrat",sans-serif; letter-spacing:-.005em; }
+p, li, td { hyphens:auto; }
+.prose p, .x, .ftl p, .lead-p, .feira .lead, .obj li, .qs li, .credits p, .card p, .steps p, .cy p, .themes div, .howgrid p, .plan td, .fside p { text-align:justify; text-align-last:left; hyphens:auto; hyphenate-limit-chars:6 3 3; }
+.mono, .kick, .mini, .when, .tags, .foco b, .grp b, .date, .plan th, .pg h4, .toc li::before, .mlist .mono { font-family:"Montserrat",sans-serif !important; font-weight:600; letter-spacing:.14em; text-transform:uppercase; }
+.kick, .mini { color:var(--orange); font-size:7.4pt; }
+.h { font:300 27pt/1.1 "Montserrat",sans-serif; color:var(--navy); letter-spacing:-.01em; }
+.h b, .h strong { font-weight:700; }
+.h.s { font-size:17pt; }
+.rule { height:.9mm; width:16mm; background:var(--orange); }
+.lead-p { font:400 11pt/1.5 "Source Serif 4",serif; color:var(--ink2); }
+blockquote, .voices p, .mod blockquote, .ftl blockquote, .cycle blockquote, blockquote.dk { font-family:"Source Serif 4",serif !important; font-style:italic; }
+.date { background:var(--navy); color:#fff; border-radius:0; padding:.9mm 2mm; font-size:7.6pt; }
+.num b { font:300 24pt "Montserrat",sans-serif; color:var(--navy); }
+.num { background:#fff; border:1px solid var(--line); border-top:1.2mm solid var(--orange); border-radius:0; }
+.cover h1 { font:300 50pt/1 "Montserrat",sans-serif; color:var(--navy); letter-spacing:-.02em; }
+.cover h1 em { font:italic 600 34pt "Montserrat",sans-serif; color:var(--orange); }
+.cover .sub { font-family:"Source Serif 4",serif; }
+.opener h2.yn { font:200 96pt/1 "Montserrat",sans-serif; color:var(--orange); font-style:normal; }
+.feira h2 { font:300 38pt "Montserrat",sans-serif; }
+.card { border-radius:0; border:0; border-bottom:1.2mm solid var(--orange); background:var(--bg); }
+.card h4 { font:600 11pt "Montserrat",sans-serif; color:var(--navy); }
+.themes div, .steps div, .cy div { border-radius:0; border-left:1mm solid var(--orange); background:var(--bg); }
+.themes b { font:600 9.4pt "Montserrat",sans-serif; }
+.matrix td span { border-radius:0; font:600 10pt "Montserrat",sans-serif; }
+.voices figure { border-radius:0; background:var(--bg); border-top:1.2mm solid var(--orange); }
+.howto, .cycle { border-radius:0; background:var(--bg); border-left:1.2mm solid var(--orange); }
+.ficha { border-radius:0; border:1px solid var(--navy); border-top:2mm solid var(--navy); }
+.credits { border-radius:0; }
+
+/* módulos de ação: coluna de fotos + coluna de texto, alternando lados */
+.page.two { gap:6mm; }
+.page.two .mod + .mod { border-top:0; padding-top:0; }
+.page.two .mod { display:grid; grid-template-columns:1.45fr 1fr; grid-template-rows:auto 1fr auto; grid-template-areas:"mos head" "mos txt" "mos foot"; column-gap:6mm; }
+.page.two .mod:nth-child(2) { grid-template-columns:1fr 1.45fr; grid-template-areas:"head mos" "txt mos" "foot mos"; }
+.page.two .mod > header { grid-area:head; flex-wrap:wrap; row-gap:1.2mm; border-top:1.2mm solid var(--orange); padding-top:2.5mm; }
+.page.two .mod > .txt { grid-area:txt; min-height:0; }
+.page.two .mod > .mosaic { grid-area:mos; margin:0; min-height:0; }
+.page.two .mod > footer { grid-area:foot; }
+.page.two .mod .tags { margin-left:0; width:100%; text-align:left; }
+.page.two .mod h3 { font:700 14pt/1.15 "Montserrat",sans-serif; color:var(--navy); }
+.page.two .row { grid-template-columns:1fr; gap:1.6mm; }
+/* página inteira: faixa de título + texto à esquerda e fotos à direita */
+.page > .mod.big:only-child { display:grid; grid-template-columns:68mm 1fr; grid-template-rows:auto 1fr auto; grid-template-areas:"head head" "txt mos" "foot mos"; column-gap:7mm; }
+.page > .mod.big:only-child > header { grid-area:head; background:var(--navy); color:#fff; margin:0 0 5mm; padding:3mm 4mm; }
+.page > .mod.big:only-child > header .when, .page > .mod.big:only-child > header .tags { color:#C9D3DE; }
+.page > .mod.big:only-child > header .date { background:var(--orange); }
+.page > .mod.big:only-child > .txt { grid-area:txt; min-height:0; }
+.page > .mod.big:only-child > .mosaic, .page > .mod.big:only-child > .hg { grid-area:mos; margin:0; min-height:0; }
+.page > .mod.big:only-child > footer { grid-area:foot; }
+.page > .mod.big:only-child h3 { font:300 22pt/1.12 "Montserrat",sans-serif; color:var(--navy); margin-bottom:3mm; }
+.page > .mod.big:only-child .row { grid-template-columns:1fr; gap:2mm; }
+.page > .mod.big:only-child .x { font-size:10.2pt; }
+.mosaic.m6.full, .mosaic.m5.full { grid-template-columns:1fr 1fr; grid-template-rows:2fr 1fr 1fr; }
+.mosaic.m6.full .t:first-child, .mosaic.m5.full .t:first-child { grid-column:span 2; grid-row:auto; }
+.mosaic.m5.full .t:last-child { grid-column:span 2; }
+.mosaic .t, .sv .t { border-radius:0; }
+.foco { background:#fff; border:1px solid var(--line); border-left:1.2mm solid var(--orange); border-radius:0; font-size:8.7pt; font-family:"Source Serif 4",serif; }
+.grp { background:var(--bg); border:0; border-radius:0; font-family:"Montserrat",sans-serif; font-size:8pt; font-weight:500; }
+.foco b, .grp b { color:var(--orange); font-size:6.9pt; }
+.who { font-family:"Montserrat",sans-serif; font-size:7.8pt; }
+.who strong { font-weight:600; color:var(--navy); }
+.more { font-family:"Montserrat",sans-serif; font-style:normal; font-size:7.3pt; color:var(--ink2); }
+.play { font-family:"Montserrat",sans-serif; border-radius:0; background:var(--navy); }
+/* homenagens em página inteira */
+.page > .mod.hom.big:only-child > .hg { display:grid; grid-template-columns:1fr; }
+.page > .mod.hom.big:only-child > .hg.n2 { grid-template-columns:1fr 1fr; grid-template-rows:1fr; }
+.hg { gap:4mm; } .hg .t.card { height:100%; }
+/* ===== sem transparências (compatível com qualquer leitor de PDF) ===== */
+.cover .veil, .feira .veil, .feira .bg { display:none !important; }
+.cover .flower { opacity:1; }
+.cover .bg { height:122mm; bottom:30mm; }
+.cover .foot { background:#183149; height:30mm; align-items:center; padding:0 18mm; }
+.cover .foot span { color:#C9D3DE; }
+.cover .mosaic img { box-shadow:none; }
+.mlist li { border-top:1px solid #33506B; }
+.feira { background:#0F2236; }
+.feira th, .feira td { border-top:1px solid #33506B; }
+blockquote.dk { background:#1F3D5C; }
+.pfoot { color:#C9D3DE; }
+.fp img.fit { background:#1F3D5C; }
+.rt u { box-shadow:none; }
+.play { background:#183149; }
+/* mosaicos para coluna vertical */
+.page.two .mosaic.m1 { grid-template:1fr / 1fr; }
+.page.two .mosaic.m2 { grid-template:1fr 1fr / 1fr; }
+.page.two .mosaic.m3 { grid-template:2fr 1fr / 1fr 1fr; }
+.page.two .mosaic.m3 .t:first-child { grid-column:span 2; grid-row:auto; }
+.page.two .mosaic.m4 { grid-template:2fr 1fr / 1fr 1fr 1fr; }
+.page.two .mosaic.m4 .t:first-child { grid-column:span 3; grid-row:auto; }
+.page.two .mosaic.m4 .t:last-child { grid-column:auto; }
+.page.two .mosaic.m5 { grid-template:1.6fr 1fr 1fr / 1fr 1fr; }
+.page.two .mosaic.m5 .t:first-child { grid-column:span 2; grid-row:auto; }
+.page.two .mosaic.v3 { grid-template:1fr / 1fr 1fr 1fr; }
+.page > .mod.big:only-child .mosaic.m4 { grid-template:2fr 1fr / 1fr 1fr 1fr; }
+.page > .mod.big:only-child .mosaic.m4 .t:first-child { grid-column:span 3; grid-row:auto; }
+.page > .mod.big:only-child .mosaic.m4 .t:last-child { grid-column:auto; }
+.page > .mod.big:only-child .mosaic.m3 { grid-template:2fr 1fr / 1fr 1fr; }
+.page > .mod.big:only-child .mosaic.m3 .t:first-child { grid-column:span 2; grid-row:auto; }
+.page > .mod.big:only-child .mosaic.m2 { grid-template:1fr 1fr / 1fr; }
+.mod table.li th, .mod table.li td { display:block; width:auto; border:0; padding:0; }
+.mod table.li tr { display:block; border-top:1px dashed var(--line); padding:1.2mm 0; }
+.mod table.li th { font:600 8.4pt "Montserrat",sans-serif; color:var(--navy); }
+.plan td { text-align:left !important; hyphens:manual; }
+.plan td { padding:1.3mm 2.5mm 1.3mm 0; } .results { gap:1.2mm; }
+/* ===== revisão final ===== */
+.mosaic .t img, .sv .t img { object-position:50% 28%; }
+.mosaic .t.fit, .mosaic .t.fit img { background:#fff; }
+.mosaic.v3 .t img { transform:none; }
+.mosaic.v1 { grid-template:1fr / 1fr !important; }
+.mosaic.v2 { grid-template:1fr / 1fr 1fr !important; }
+.mosaic.v1 .t img, .mosaic.v2 .t img { object-position:50% 40%; }
+.page > .mod.big:only-child .mosaic.m5 { grid-template:2fr 1fr 1fr / 1fr 1fr !important; }
+.page > .mod.big:only-child .mosaic.m5 .t:first-child { grid-column:span 2; grid-row:auto; }
+.page > .mod.big:only-child .mosaic.m5 .t:last-child { grid-column:auto; }
+.play { padding:.8mm 2mm .8mm 4.2mm; font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:6.6pt; }
+.play::before { content:""; position:absolute; left:1.7mm; top:50%; margin-top:-1.1mm; border-left:1.6mm solid #fff; border-top:1.1mm solid transparent; border-bottom:1.1mm solid transparent; }
+.play.s { position:relative; }
+.cy div:not(:last-child)::after { content:"›"; font:700 16pt "Montserrat",sans-serif; right:-2.6mm; top:38%; }
+.cycle { margin-top:auto; }
+.themes div, .card p, .cy p, .howgrid p, .foco.s, .fside p, .steps p, .pg li span { text-align:left !important; hyphens:manual; }
+.pg li b, h1, h2, h3, h4, h5, .tags, .grp { hyphens:none; }
+.tags { white-space:normal; }
+.toc li::before { display:inline-block; min-width:7mm; }
+.mlist li { break-inside:avoid; }
+.mlist em i { break-inside:avoid; }
+.card img { flex:none; height:40mm; }
+.card div { flex:1; }
+.feira .fgrid { flex:none; height:96mm; }
+.fside { overflow:hidden; }
+.fp { min-height:0; overflow:hidden; }
+.fp img { min-height:0; height:100%; }
+.fside .fp { flex:none; height:70mm; grid-template-rows:34mm 34mm; }
+.fside .fp img { height:34mm; width:100%; object-fit:cover; }
+.end .voices figure { padding:4mm 5mm; }
+.end .voices p { font-size:11.5pt; }
+.fside .fp { grid-template-rows:1fr; height:90mm; } .fside .fp img { height:90mm; object-fit:contain; background:#1F3D5C; }
+.opener h2.yn.tl { font:300 30pt/1.1 "Montserrat",sans-serif; color:var(--orange); margin:4mm 0 3mm; }
+.year .mlist { columns:4; column-gap:5mm; margin-top:4mm; }
+.year .mlist li { padding:1.4mm 0; }
+.year .mlist em { font-size:7.4pt; line-height:1.25; }
+.year .op-strip { min-height:44mm; }
+.year .op-strip { flex:none; height:46mm; min-height:0; margin:0 13mm 16mm; } .year .op-in { flex:1; }
+</style></head><body>
+
+<section class="cover">
+<img class="bg" src="fotos/20250815-0016.jpg" alt="">
+<div class="veil"></div>
+<svg class="flower" viewBox="0 0 520 520"><g fill="none" stroke="#F18407" stroke-width="1.6"><circle cx="260" cy="260" r="90"/><circle cx="260" cy="170" r="90"/><circle cx="338" cy="215" r="90"/><circle cx="338" cy="305" r="90"/><circle cx="260" cy="350" r="90"/><circle cx="182" cy="305" r="90"/><circle cx="182" cy="215" r="90"/></g></svg>
+<div class="top"><img src="logo_flupp_w.png" alt="FLUPP"><span class="mono">Formação Continuada · Portfólio da escola parceira</span></div>
+<div class="title"><span class="mono kick">Portfólio de ações</span><h1>Escola<br>Lúcia Penido<em>2025–2026</em></h1>
+<p class="sub">Aulas, projetos, família, formação e resultados da EMEB Professora Lúcia Marcondes Machado Penido, escola do campo e multisseriada, de agosto de 2025 a novembro de 2026.</p></div>
+<div class="foot"><b>Fazenda Roncador · Querência, MT</b><span>Fundação Lucia e Pelerson Penido<br>Novembro de 2026</span></div>
+</section>
+
+<section class="page flow">
+<span class="mono kick">Apresentação</span><h2 class="h">Uma escola do campo que aprende&nbsp;junto</h2><div class="rule"></div>
+<div class="cols2">
+<div class="prose">
+<p class="lead-p">Este portfólio reúne as ações da EMEB Professora Lúcia Marcondes Machado Penido, escola multisseriada da Fazenda Roncador, em Querência (MT), registradas entre agosto de 2025 e novembro de 2026, período de acompanhamento pedagógico da Fundação Lucia e Pelerson Penido (FLUPP).</p>
+<p>O conteúdo foi construído a partir das mensagens e fotos que a equipe compartilhou no grupo “Vivências e Descobertas na Escola”: 543 fotos no acervo. Cada ação das turmas traz data, tema, turma, profissionais responsáveis, foco de aprendizagem e fotos selecionadas. Os registros de formação estão reunidos no percurso formativo.</p>
+<h4 class="mini">Para que serve este portfólio</h4>
+<ol class="obj"><li><span><b>Dar visibilidade</b> ao trabalho da equipe diante das famílias, da rede e dos parceiros.</span></li><li><span><b>Registrar a história</b> da escola de forma organizada, mês a mês.</span></li><li><span><b>Reunir evidências</b> de aprendizagem que apoiem as próximas decisões pedagógicas.</span></li><li><b>Servir de material de formação</b>: as práticas aqui descritas podem ser adaptadas por outras turmas e escolas.</li></ol>
+</div>
+<div>
+<div class="nums"><div class="num"><b>47</b><span>ações das turmas, com fotos</span></div><div class="num"><b>16</b><span>registros do percurso formativo</span></div><div class="num"><b>16</b><span>meses de registros (ago/2025 a nov/2026)</span></div><div class="num"><b>8 de 10</b><span>indicadores acima do município (set/2026)</span></div><div class="num"><b>543</b><span>fotos no acervo do grupo</span></div><div class="num"><b>6</b><span>etapas atendidas, da Educação Infantil ao Ensino Médio</span></div></div>
+<h4 class="mini">Sumário</h4>
+<ol class="toc"><li><span>Mapa das práticas</span><i>3</i></li><li><span>Projetos em destaque</span><i>4</i></li><li><span>Especial Feira do Conhecimento</span><i>5</i></li><li><span>Percurso formativo</span><i>6</i></li><li><span>Linha do tempo</span><i>8</i></li><li><span>Resultados e próximos passos</span><i>35</i></li><li><span>Quem fez</span><i>36</i></li><li><span>Para usar na formação</span><i>37</i></li><li><span>Vozes, fontes e ficha técnica</span><i>38</i></li></ol>
+</div></div>
+<div class="howto"><h4 class="mini">Como ler cada ação</h4>
+<div class="howgrid"><div><span class="date">15/08/2025</span><p>Data do registro no grupo</p></div><div><b class="tg">MATEMÁTICA NA PRÁTICA</b><p>Temas da ação (podem ser mais de um)</p></div><div><p class="foco s"><b>Foco de aprendizagem</b>O que os estudantes aprenderam</p></div><div><span class="more">No portfólio online: 9 fotos</span><p>Total de fotos da ação na versão online</p></div></div></div>
+</section>
+
+<section class="page flow">
+<span class="mono kick">01 · Mapa das práticas</span><h2 class="h">Em que a escola concentrou o trabalho</h2><div class="rule"></div>
+<div class="cols2 top">
+<div><h4 class="mini">Ações por tema</h4><p class="note">Todas as ações deste portfólio (47 das turmas e 16 de formação). Uma ação pode ter mais de um tema.</p><div class="bars"><div class="bar"><span class="bl">Leitura e escrita</span><span class="bt"><i style="width:100.0%"></i></span><b>21</b></div><div class="bar"><span class="bl">Formação</span><span class="bt"><i style="width:76.2%"></i></span><b>16</b></div><div class="bar"><span class="bl">Matemática na prática</span><span class="bt"><i style="width:61.9%"></i></span><b>13</b></div><div class="bar"><span class="bl">Família e comunidade</span><span class="bt"><i style="width:47.6%"></i></span><b>10</b></div><div class="bar"><span class="bl">Educação Infantil</span><span class="bt"><i style="width:42.9%"></i></span><b>9</b></div><div class="bar"><span class="bl">Meio ambiente e campo</span><span class="bt"><i style="width:33.3%"></i></span><b>7</b></div><div class="bar"><span class="bl">Cidadania e saúde</span><span class="bt"><i style="width:28.6%"></i></span><b>6</b></div><div class="bar"><span class="bl">Comemorações</span><span class="bt"><i style="width:14.3%"></i></span><b>3</b></div></div></div>
+<div class="prose"><h4 class="mini">Leitura do mapa</h4><p>Leitura e escrita e Matemática na prática concentram a maior parte das ações, o que acompanha as prioridades do Plano de Intervenção. A Educação Infantil aparece com propostas de brincar e aprender, e o território (lavoura, horta, pecuária, represa) entra como sala de aula em vários momentos.</p><p>A família participa de forma direta em projetos como a Sacola Viajante, os cartazes de campanha e A União Faz a Vida, um sinal de que a escola usa a comunidade como parceira de aprendizagem.</p></div>
+</div>
+<h4 class="mini" style="margin-top:8mm">Matriz de práticas: temas por turma</h4><p class="note">Quantas ações das turmas de cada tema envolveram cada etapa. Quanto mais escura a célula, mais ações. Formação e Educação Infantil não entram como linhas: a primeira não tem turma, e a segunda já é uma coluna.</p>
+<table class='matrix'><tr><th></th><th>Ed. Infantil</th><th>1º ano</th><th>2º e 3º anos</th><th>4º e 5º anos</th><th>Anos Finais</th><th>Ensino Médio</th></tr><tr><th>Matemática na prática</th><td><span class='lt' style='background:#BEC5CB'>3</span></td><td><span class='lt' style='background:#9EA9B3'>5</span></td><td><span class='lt' style='background:#9EA9B3'>5</span></td><td><span class='lt' style='background:#BEC5CB'>3</span></td><td><span class='lt' style='background:#F4F6F8'></span></td><td><span class='lt' style='background:#F4F6F8'></span></td></tr><tr><th>Leitura e escrita</th><td><span class='' style='background:#7F8D9A'>7</span></td><td><span class='' style='background:#6F7F8E'>8</span></td><td><span class='' style='background:#213950'>13</span></td><td><span class='' style='background:#8F9BA7'>6</span></td><td><span class='lt' style='background:#F4F6F8'></span></td><td><span class='lt' style='background:#F4F6F8'></span></td></tr><tr><th>Meio ambiente e campo</th><td><span class='lt' style='background:#F4F6F8'></span></td><td><span class='lt' style='background:#F4F6F8'></span></td><td><span class='lt' style='background:#BEC5CB'>3</span></td><td><span class='lt' style='background:#CDD3D8'>2</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td></tr><tr><th>Cidadania e saúde</th><td><span class='lt' style='background:#CDD3D8'>2</span></td><td><span class='lt' style='background:#CDD3D8'>2</span></td><td><span class='lt' style='background:#AEB7BF'>4</span></td><td><span class='lt' style='background:#BEC5CB'>3</span></td><td><span class='lt' style='background:#CDD3D8'>2</span></td><td><span class='lt' style='background:#BEC5CB'>3</span></td></tr><tr><th>Família e comunidade</th><td><span class='lt' style='background:#BEC5CB'>3</span></td><td><span class='lt' style='background:#AEB7BF'>4</span></td><td><span class='' style='background:#7F8D9A'>7</span></td><td><span class='lt' style='background:#AEB7BF'>4</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#F4F6F8'></span></td></tr><tr><th>Comemorações</th><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td><td><span class='lt' style='background:#DDE1E4'>1</span></td></tr></table>
+<h4 class="mini" style="margin-top:6mm">Os temas</h4>
+<div class="themes">
+<div><b>Matemática na prática</b>Número, medidas, geometria e cálculo com material concreto e jogos.</div>
+<div><b>Leitura e escrita</b>Leitura em voz alta, fluência, gêneros textuais e produção escrita.</div>
+<div><b>Educação Infantil</b>Brincar e aprender: números, letras, música e movimento.</div>
+<div><b>Meio ambiente e campo</b>O território como sala de aula: lavoura, horta, pecuária e água.</div>
+<div><b>Cidadania e saúde</b>Alimentação, valorização da vida, participação e respeito.</div>
+<div><b>Família e comunidade</b>Ações com as famílias, a fazenda e os parceiros.</div>
+<div><b>Comemorações</b>Datas e homenagens que marcam a vida da escola.</div>
+<div><b>Formação</b>Encontros, materiais e acompanhamento da FLUPP.</div>
+</div>
+</section>
+
+<section class="page flow">
+<span class="mono kick">02 · Projetos em destaque</span><h2 class="h">Os projetos que marcaram os dois anos</h2><div class="rule"></div>
+<div class="cards"><a class="card" href="#m-feira-conhecimento"><img src="fotos/20251124-0053.jpg" alt=""><div><h4>Especial Feira do Conhecimento</h4><p>A noite de 25/11/2025: exposição de trabalhos, A União Faz a Vida, OPA e música.</p></div></a><a class="card" href="#m-uniao-familias"><img src="fotos/20261016-0022.jpg" alt=""><div><h4>A União Faz a Vida</h4><p>Da expedição investigativa de 2025 às pastas levadas para as famílias em 2026.</p></div></a><a class="card" href="#m-opa"><img src="fotos/20251124-0065.jpg" alt=""><div><h4>OPA: o profissional do amanhã</h4><p>A pecuária da Fazenda Roncador estudada no campo, no Retiro Darro.</p></div></a><a class="card" href="#m-piquenique-literario"><img src="fotos/20250818-0054.jpg" alt=""><div><h4>Leitura em toda parte</h4><p>Piquenique literário, colaboradores da fazenda lendo com as crianças, Sacola Viajante e leitura na represa.</p></div></a><a class="card" href="#m-mercadinho"><img src="fotos/20251007-0095.jpg" alt=""><div><h4>Matemática na prática</h4><p>Mercadinho, material dourado, ábaco, sólidos, torta na cara e divisão.</p></div></a><a class="card" href="#m-lavoura-soja"><img src="fotos/20250818-0147.jpg" alt=""><div><h4>Campo e alimentação</h4><p>Colheita da soja, horta da escola e lanches saudáveis feitos pelos estudantes.</p></div></a><a class="card" href="#m-queimadas"><img src="fotos/20251010-0122.jpg" alt=""><div><h4>Meio ambiente e cidadania</h4><p>Queimadas e Qualidade do Ar, cartazes de campanha e PEA Campo Limpo.</p></div></a><a class="card" href="#m-musica"><img src="fotos/20250819-0038.jpg" alt=""><div><h4>Educação Infantil</h4><p>Números, letras, música e amarelinha: aprender brincando.</p></div></a><a class="card" href="#m-analise-comparativa"><img src="fotos/20251010-0132.jpg" alt=""><div><h4>Formação FLUPP</h4><p>Encontros, materiais, vídeos da equipe e o acompanhamento dos resultados.</p></div></a></div>
+</section>
+
+<section class="feira">
+<img class="bg" src="fotos/20251124-0066.jpg" alt=""><div class="veil"></div>
+<div class="fin"><span class="mono kick">03 · Especial · 25 de novembro de 2025</span><h2>Feira do Conhecimento</h2><div class="rule"></div>
+<p class="lead">Às 19h30, a EMEB Lúcia Penido abriu as portas para a comunidade com exposição de trabalhos escolares, apresentação dos projetos A União Faz a Vida e OPA e apresentações musicais. O vídeo da noite foi enviado às famílias em dezembro.</p>
+<table><tr><th>Projeto</th><td><b>A União Faz a Vida</b><span>2º e 3º anos · Sandra Sousa</span></td><td>Expedição investigativa, trilha na mata e cooperação. Em 2026, o programa chegou às famílias.</td></tr><tr><th>Projeto</th><td><b>A União Faz a Vida</b><span>4º e 5º anos · Ana Cláudia Melo</span></td><td>O trabalho da turma virou relato em vídeo no encontro de formação de outubro.</td></tr><tr><th>Projeto</th><td><b>OPA: Cria, Recria e Engorda</b><span>8º e 9º anos · Iaçanã</span></td><td>Visita ao Retiro Darro com a veterinária Débora e a zootecnista Lusiane para estudar as fases da pecuária de corte.</td></tr><tr><th>Exposição</th><td><b>Trabalhos escolares</b><span>Todas as turmas · Equipe da escola</span></td><td>Painéis com fotos e produções das turmas ao longo do ano.</td></tr><tr><th>Música</th><td><b>Apresentações musicais</b><span>Estudantes · Equipe da escola</span></td><td>Anunciadas no cartaz, encerraram a programação da noite.</td></tr></table>
+
+<div class="fgrid"><img class="poster" src="fotos/20251123-0024.jpg" alt="Cartaz da Feira do Conhecimento"><div class="fside"><span class="mono kick">Os painéis</span><p>Na véspera, a FLUPP e a equipe reuniram as fotos das turmas para os painéis da exposição.</p><div class="fp"><img src="fotos/20251124-0051.jpg" alt=""><img src="fotos/20251124-0053.jpg" alt=""></div></div></div>
+</div><div class="pfoot"><span>Portfólio Lúcia Penido 2025–2026 · FLUPP</span><b>5</b></div></section>
+
+<section class="page flow">
+<span class="mono kick">04 · Percurso formativo</span><h2 class="h">A formação continuada mês a mês</h2><div class="rule"></div>
+<p class="lead-p narrow">Encontros, materiais e orientações da FLUPP registrados no grupo. É o fio que liga os registros das turmas aos resultados de 2026.</p>
+<ol class="ftl"><li><span class="date">13/08/2025</span><h4>Primeiro encontro e criação do grupo</h4><p>A diretora Celijane criou o grupo Vivências e Descobertas na Escola para reunir os registros da equipe. Depois do encontro presencial, a formadora Vanuse compartilhou o material do MEC sobre a complexidade dos textos (CNCA) como referência para a escolha de textos em sala.</p></li><li><span class="date">19/08/2025</span><h4>A FLUPP acompanha de perto</h4><p>Por sugestão da formadora Vanuse, Silvia, da Fundação Lucia e Pelerson Penido, entrou no grupo para acompanhar o dia a dia da escola. No mesmo dia, a equipe recebeu o link do drive com o material de cada encontro de formação.</p></li><li><span class="date">23/08/2025</span><h4>O portfólio começa a ganhar forma</h4><p>Leonardo enviou o primeiro esboço do portfólio no Sway para a equipe revisar os textos e pediu uma foto que representasse a escola. A equipe aprovou e seguiu enviando registros.</p></li><li><span class="date">04/09/2025</span><h4>O site da escola no ar</h4><p>O primeiro esboço do site escolaluciamarcondes.site foi apresentado à equipe junto com a nova versão do portfólio, para ajustes no encontro seguinte. O professor Douglas entrou no grupo no mesmo dia.</p></li><li><span class="date">10/09/2025</span><h4>Encontro de formação de setembro</h4><p>Depois da oficina, Leonardo compartilhou modelos de planificação para montar sólidos de papel e o formulário de avaliação da formação. Na volta, Vanuse agradeceu a dedicação da equipe e destacou a força das trocas de experiência.</p></li><li><span class="date">16/09/2025</span><h4>Materiais para avaliar a fluência e incluir</h4><p>A formadora Vanuse levou ao grupo modelos de avaliação da fluência leitora (CAEd) para o 2º e o 5º ano, como referência para os testes da escola, e materiais do INES sobre alfabetização de crianças surdas, Matemática, Artes e Ciências em Libras.</p></li><li><span class="date">13/10/2025</span><h4>Encontro de formação de outubro</h4><p>Encontro presencial nos dias 13 e 14 de outubro. Os relatos da equipe viraram uma série de vídeos editada por Leonardo e compartilhada no grupo nas semanas seguintes:</p><ul class="sub"><li><span><b>Depoimento sobre a IA</b> · Como a equipe usou a inteligência artificial</span></li><li><span><b>Relato de atividade</b> · Professora Ana</span></li><li><span><b>As turmas multisseriadas</b> · Professoras Sandra e Ana</span></li><li><span><b>Projeto A União Faz a Vida</b> · Professoras Sandra e Ana</span></li><li><span><b>Mercadinho</b> · Professora Sandra</span></li><li><span><b>Relato das professoras</b> · Maria e Andreia</span></li><li><span><b>Produção textual</b> · Professora Sandra</span></li></ul></li><li><span class="date">15/10/2025</span><h4>Site atualizado</h4><p>O site ganhou o logo da escola, uma nova seção de destaques, a página de vídeos reorganizada e um blog para artigos pedagógicos organizados por tema.</p></li><li><span class="date">27/10/2025</span><h4>Canva Educação e inteligência artificial</h4><p>A equipe testou um jogo interativo de classificação dos animais feito no Canva, recebeu o convite para a conta Canva Educação da escola e experimentou a IA para reescrever propostas em versão para o estudante e para o professor.</p></li></ol>
+</section>
+<section class="page flow">
+<span class="mono kick">04 · Percurso formativo (continuação)</span><h2 class="h">Do diagnóstico ao Plano de Intervenção</h2><div class="rule"></div>
+<p class="lead-p narrow">A partir da avaliação diagnóstica, a formação chegou ao Plano de Intervenção e passou a acompanhar os resultados de perto, turma por turma.</p>
+<ol class="ftl bal"><li><span class="date">12/12/2025</span><h4>Carta de fim de ano</h4><p>Vanuse e Leonardo escreveram uma carta à equipe reconhecendo os desafios da educação rural, da multisseriação e da diversidade de perfis, com uma palavra para cada pessoa: a liderança de Celijane, a constância de Sandra, a energia de Ana Cláudia, a maturidade de Rafael, o cuidado de Maria Velange, a firmeza de Iaçanã e o comprometimento de Douglas.</p><blockquote>“Vocês fizeram muita diferença na nossa escola, só ganhamos com a chegada de vocês.”<cite>Celijane, diretora, dezembro de 2025</cite></blockquote></li><li><span class="date">24/02/2026</span><h4>Volta às aulas e avaliações diagnósticas</h4><p>A FLUPP confirmou o número de estudantes por turma dos Anos Finais e do Ensino Médio (6º ano: 9; 7º: 4; 8º: 5; 9º: 9; Ensino Médio: 7, 5 e 3) e acompanhou a preparação para a avaliação diagnóstica do município, liberada depois de 9 de março, para fechar os mapas de habilidades.</p></li><li><span class="date">30/03/2026</span><h4>Encontro de formação de março</h4><p>Encontro dedicado ao planejamento por habilidades. A equipe recebeu as escalas de proficiência do Saeb para o Ensino Fundamental e reabriu as pastas de cada encontro no drive para consulta.</p></li><li><span class="date">02/07/2026</span><h4>Balanço do primeiro semestre</h4><p>No último encontro do semestre, a equipe retomou o Plano de Intervenção, analisou produções textuais dos estudantes e discutiu como transformar dados e evidências em decisões de ensino. O combinado para o segundo semestre: escrita como rotina, com produção, revisão e reescrita, cartazes de apoio, rubricas simples e apoios diferenciados para cada nível.</p><blockquote>“O plano não pode ficar apenas no documento.”<cite>Vanuse Ribeiro, julho de 2026</cite></blockquote></li><li><span class="date">16/09/2026</span><h4>Os resultados de maio a setembro</h4><p>A FLUPP comparou os resultados atuais com a avaliação de maio. Dos 8 indicadores comparáveis do 2º ao 5º ano, 6 melhoraram, e a Matemática cresceu em todos os anos. A escola ficou acima da referência do município em 8 dos 10 indicadores.</p></li><li><span class="date">03/11/2026</span><h4>Atualização do site e do portfólio</h4><p>Vanuse pediu à equipe as fotos e os vídeos disponíveis para atualizar o site e este portfólio. Pedro entrou no grupo para ajudar com os registros.</p></li><li><span class="date">24/11/2026</span><h4>Encontro de formação de novembro</h4><p>Formação pedagógica presencial nos dias 23 e 24 de novembro. Ao final, a equipe respondeu ao questionário de avaliação dos dois dias e se comprometeu a enviar a atividade combinada no encontro.</p></li></ol>
+<div class="cycle"><h4 class="mini">O ciclo que a formação propõe</h4><div class="cy">
+<div><b>1</b><h5>Registrar</h5><p>A turma em ação: fotos e produções no grupo.</p></div>
+<div><b>2</b><h5>Diagnosticar</h5><p>Avaliação e análise item a item por habilidade.</p></div>
+<div><b>3</b><h5>Planejar</h5><p>Plano de Intervenção com foco de ensino definido.</p></div>
+<div><b>4</b><h5>Ensinar</h5><p>Aula intencional e apoios diferentes para cada nível.</p></div>
+<div><b>5</b><h5>Verificar</h5><p>Ciclos curtos: quem aprendeu e que mediação mudar.</p></div>
+</div></div>
+</section>
+
+<section class="opener dark year"><div class="op-in"><span class="mono kick">05 · Linha do tempo</span><h2 class="yn tl">Agosto de 2025 a novembro de 2026</h2><p class="lead">Um percurso contínuo: as professoras registram cada aula, a escola ganha vídeo, site e portfólio, a Feira do Conhecimento reúne a comunidade, o Plano de Intervenção orienta o ensino e A União Faz a Vida chega às casas.</p>
+<ul class="mlist"><li><span class="mono">ago/25</span><b>26</b><em><i>Primeiro encontro e criação do grupo</i><i>Mercadinho da Vila, na Fazenda Roncador</i><i>Plano cartesiano no quadro</i><i>Palavras com C, S, SS e Ç</i><i>Poemas visuais com rimas</i><i>Piquenique literário à beira da represa</i><i>Alimentação saudável: do sanduíche à salada</i><i>Visita à colheita da soja</i><i>Números e quantidades com blocos</i><i>Brincando com letras e palavras</i><i>Aula de música</i><i>Amarelinha e palitos coloridos</i><i>Piquenique da leitura</i><i>Mãos na terra: a horta da escola</i><i>Salada de frutas no palito e pizza de ovos</i><i>Material dourado e sólidos geométricos</i><i>Leitura coletiva</i><i>A FLUPP acompanha de perto</i><i>Repórteres por um dia</i><i>Colaboradores da fazenda leem com os estudantes</i><i>O portfólio começa a ganhar forma</i><i>Lição de casa</i><i>Composição de números com o ábaco</i><i>Expedição investigativa: A União Faz a Vida</i><i>Leitura individual e o telefone de leitura</i><i>Ditado com palitos e material dourado</i></em></li><li><span class="mono">set/25</span><b>7</b><em><i>Sólidos geométricos com massinha e palitos</i><i>O site da escola no ar</i><i>Caminhada cívica da Independência</i><i>Setembro Amarelo</i><i>Encontro de formação de setembro</i><i>O Carteiro Chegou</i><i>Materiais para avaliar a fluência e incluir</i></em></li><li><span class="mono">out/25</span><b>9</b><em><i>Torta na cara com desafios matemáticos</i><i>Fato ou opinião?</i><i>Multiplicação em movimento</i><i>Queimadas e Qualidade do Ar</i><i>Encontro de formação de outubro</i><i>Dia dos Professores</i><i>Site atualizado</i><i>Sacola Viajante e O Grande Rabanete</i><i>Canva Educação e inteligência artificial</i></em></li><li><span class="mono">nov/25</span><b>2</b><em><i>Cartazes de campanha com as famílias</i><i>OPA: o profissional do amanhã</i></em></li><li><span class="mono">dez/25</span><b>1</b><em><i>Carta de fim de ano</i></em></li><li><span class="mono">fev/26</span><b>1</b><em><i>Volta às aulas e avaliações diagnósticas</i></em></li><li><span class="mono">mar/26</span><b>1</b><em><i>Encontro de formação de março</i></em></li><li><span class="mono">abr/26</span><b>2</b><em><i>Leitura deleite na beira da represa</i><i>O gênero textual receita</i></em></li><li><span class="mono">jul/26</span><b>1</b><em><i>Balanço do primeiro semestre</i></em></li><li><span class="mono">set/26</span><b>1</b><em><i>Os resultados de maio a setembro</i></em></li><li><span class="mono">out/26</span><b>2</b><em><i>Dia dos Professores 2026</i><i>A União Faz a Vida chega às famílias</i></em></li><li><span class="mono">nov/26</span><b>10</b><em><i>Atualização do site e do portfólio</i><i>PEA Campo Limpo: resíduos sólidos</i><i>Aprendendo a divisão</i><i>Fábrica de Textos</i><i>Sacola das Operações e Caixa de Subtração</i><i>Cantinho da Leitura</i><i>Quantos são? Contagem no quadro</i><i>Parlenda, música e dramatização</i><i>Que letra é essa?</i><i>Encontro de formação de novembro</i></em></li></ul></div><div class="op-strip n4"><img src="fotos/20250818-0122.jpg" alt=""><img src="fotos/20261016-0039.jpg" alt=""><img src="fotos/20250819-0031.jpg" alt=""><img src="fotos/20261107-0021.jpg" alt=""></div><div class="pfoot"><span>Portfólio Lúcia Penido 2025–2026 · FLUPP</span><b>8</b></div></section>
+<section class="page two"><article class="mod" id="m-mercadinho">
+  <header><span class="date">15/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Matemática na prática · Família e comunidade</span></header>
+  <div class="txt"><h3>Mercadinho da Vila, na Fazenda&nbsp;Roncador</h3><p class="x">Os estudantes do 2º e do 3º ano foram ao mercadinho da vila e vivenciaram o uso do dinheiro: calcularam valores, conferiram o troco e planejaram as compras. Nas embalagens, identificaram cilindros, prismas, cubos e esferas, leram a data de validade e compararam produtos vendidos em litros e em quilos ou gramas.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Sistema monetário, troco e planejamento de compras; sólidos geométricos nas embalagens; grandezas e medidas (litro, quilo e grama).</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250815-0017.jpg" alt=""></figure><figure class="t"><img src="fotos/20250815-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20250815-0018.jpg" alt=""></figure><figure class="t"><img src="fotos/20250815-0016.jpg" alt=""></figure><figure class="t"><img src="fotos/20250815-0023.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article><article class="mod" id="m-plano-cartesiano">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Plano cartesiano no&nbsp;quadro</h3><p class="x">Atividade lúdica para o 5º ano: com um plano cartesiano desenhado em papel e notas adesivas, cada estudante localizou pontos e descobriu caminhos entre eles.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Localização e movimentação no plano: coordenadas e caminhos.</p><p class="grp"><b>Turmas</b>5º ano</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 5º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250818-0027.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0029.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0031.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0033.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0035.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-ortografia">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Palavras com C, S, SS e&nbsp;Ç</h3><p class="x">Em uma brincadeira de classificação, os estudantes separaram palavras escritas com C, S, SS e Ç e conferiram juntos a escrita de cada uma no quadro: carroça, palhaço, criança, sino, pássaro, sela e sorvete.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Regularidades ortográficas: usos de C, S, SS e Ç.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º e 5º&nbsp;anos</p></div>
+  <div class="mosaic m1"><figure class="t"><img src="fotos/20250818-0036.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 1 foto</span></footer>
+</article><article class="mod" id="m-poemas-visuais">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Poemas visuais com&nbsp;rimas</h3><p class="x">As crianças criaram poemas visuais simples, brincando com rimas e com a disposição das palavras na página.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Rima, sonoridade e disposição gráfica do poema.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20250818-0037.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0037-c.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-piquenique-literario">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita · Família e comunidade</span></header>
+  <div class="txt"><h3>Piquenique literário à beira da&nbsp;represa</h3><p class="x">Um encontro ao ar livre para celebrar a leitura. Entre livros, risadas e conversas, os estudantes da Pré-escola ao 5º ano participaram de uma competição de leitura em voz alta, com microfone na mão e a represa ao fundo.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Leitura expressiva em voz alta, fluência e gosto pela leitura.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano · 2º e 3º anos · 4º e 5º anos</p></div>
+    <p class="who">Registro da professora <strong>Ana Cláudia Melo</strong> · Pré-escola ao 5º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250818-0039.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0040.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0043.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0047.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0051.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 11 fotos</span></footer>
+</article><article class="mod" id="m-alimentacao-4-5">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Cidadania e saúde</span></header>
+  <div class="txt"><h3>Alimentação saudável: do sanduíche à&nbsp;salada</h3><p class="x">Os estudantes do 4º e do 5º ano refletiram sobre como os hábitos alimentares mexem com a saúde e com a disposição para aprender. Depois, de touca e mãos limpas, montaram sanduíches naturais e prepararam juntos uma salada para dividir com a turma.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Hábitos alimentares, saúde e trabalho colaborativo.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º e 5º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250818-0067.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0073.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0078.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0092.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0095.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 10 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-lavoura-soja">
+  <header><span class="date">18/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Meio ambiente e campo · Família e comunidade</span></header>
+  <div class="txt"><h3>Visita à colheita da&nbsp;soja</h3><p class="x">Aprender na prática: a turma foi até a lavoura de soja durante a colheita, subiu nas colheitadeiras e conheceu de perto as máquinas e o trabalho que movem a economia da região.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Trabalho no campo, tecnologia agrícola e economia da região.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Registro da professora <strong>Ana Cláudia Melo</strong></p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250818-0141.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0122.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0124.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0130.jpg" alt=""></figure><figure class="t"><img src="fotos/20250818-0133.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article><article class="mod" id="m-numeros">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Educação Infantil · Matemática na prática</span></header>
+  <div class="txt"><h3>Números e quantidades com&nbsp;blocos</h3><p class="x">Com blocos coloridos espalhados pelo chão, as crianças contaram, compararam e associaram cada numeral à sua quantidade, montando torres e filas que mostravam o número pedido.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Contagem e correspondência entre numeral e quantidade.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0012.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0014.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0015.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0016.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0017.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article></section><section class="page"><article class="mod big" id="m-palavras">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Educação Infantil · Leitura e escrita</span></header>
+  <div class="txt"><h3>Brincando com letras e&nbsp;palavras</h3><p class="x">Uma sequência de propostas para aproximar as crianças do sistema de escrita de forma concreta:</p><table class="li"><tr><th>Troca de letras</th><td>Trocando uma só letra, a palavra muda e o sentido também, como em mala e bala.</td></tr><tr><th>Letras móveis</th><td>Exploração livre do alfabeto, relação entre som e grafia e a descoberta de que letras juntas formam palavras.</td></tr><tr><th>Bingo de palavras</th><td>Reconhecimento de palavras, letras e sons, com participação coletiva e competição saudável.</td></tr></table>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Sistema de escrita alfabética: letra, som e palavra.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5 full"><figure class="t"><img src="fotos/20250819-0025.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0020.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0021.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0048.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0051.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-musica">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Educação Infantil</span></header>
+  <div class="txt"><h3>Aula de&nbsp;música</h3><p class="x">Pandeiro, ukulele, cajón, tambor, prato e sinos: cada criança experimentou instrumentos diferentes, comparou os sons e tocou junto com a turma.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Escuta, ritmo e exploração sonora.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0038.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0039.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0029.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0031.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0032.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article><article class="mod" id="m-amarelinha">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Educação Infantil · Matemática na prática</span></header>
+  <div class="txt"><h3>Amarelinha e palitos&nbsp;coloridos</h3><p class="x">Na amarelinha desenhada no chão, as crianças pularam respeitando a sequência numérica e as regras combinadas. Na sala, organizaram palitos por cor para treinar a coordenação motora fina, a atenção e a percepção visual.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Sequência numérica, coordenação motora e regras de convivência.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0042.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0044.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0046.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0064.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0066.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-piquenique-ei">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Educação Infantil · Leitura e escrita</span></header>
+  <div class="txt"><h3>Piquenique da&nbsp;leitura</h3><p class="x">Livros sobre toalhas coloridas debaixo da árvore. As crianças manusearam os livros, observaram ilustrações, ouviram histórias e contaram umas às outras o que descobriram.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Manuseio de livros, escuta de histórias e leitura de imagens.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0070.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0071.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0072.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0073.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0074.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article><article class="mod" id="m-horta">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Meio ambiente e campo</span></header>
+  <div class="txt"><h3>Mãos na terra: a horta da&nbsp;escola</h3><p class="x">O 2º e o 3º ano plantaram sementes, cuidaram dos canteiros e observaram plantas, insetos, solo e ferramentas. Uma aula sobre o ciclo das plantas, o cuidado com a natureza e o trabalho em grupo.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Ciclo de vida das plantas e cuidado com o ambiente.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0098.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0099.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0100.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0101.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0102.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-alimentacao-2-3">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Cidadania e saúde</span></header>
+  <div class="txt"><h3>Salada de frutas no palito e pizza de&nbsp;ovos</h3><p class="x">Na atividade sobre alimentação saudável, as próprias crianças montaram os espetinhos de frutas e as pizzas com ovos, e depois dividiram o lanche com os colegas.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Alimentação saudável e autonomia no preparo.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250819-0104.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0105.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0106.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0109.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0113.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article><article class="mod" id="m-material-dourado">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Material dourado e sólidos&nbsp;geométricos</h3><p class="x">Com o material dourado, a turma formou números em desafios de grupo e entendeu o valor de unidades, dezenas e centenas. Em outra aula, montou e colou sólidos de papel (cubo, paralelepípedo, pirâmide, cilindro, cone e esfera) para reconhecer as partes de cada figura.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Valor posicional (unidade, dezena e centena) e sólidos geométricos.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20250819-0117.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0118.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-leitura-coletiva">
+  <header><span class="date">19/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Leitura&nbsp;coletiva</h3><p class="x">A professora leu em voz alta e as crianças acompanharam, revezando trechos. A proposta ampliou o vocabulário, a fluência e a escuta atenta.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Escuta atenta, fluência e ampliação do vocabulário.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20250819-0119.jpg" alt=""></figure><figure class="t"><img src="fotos/20250819-0119-c.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article><article class="mod" id="m-reporteres">
+  <header><span class="date">20/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Repórteres por um&nbsp;dia</h3><p class="x">O 5º ano pesquisou, escreveu e apresentou as próprias reportagens dentro de uma televisão de papelão. Uma atividade que juntou pesquisa, escrita, oralidade e trabalho em equipe.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Gênero reportagem: pesquisa, escrita e oralidade.</p><p class="grp"><b>Turmas</b>5º ano</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 5º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250820-0018.jpg" alt=""></figure><figure class="t"><img src="fotos/20250820-0019.jpg" alt=""></figure><figure class="t"><img src="fotos/20250820-0020.jpg" alt=""></figure><figure class="t"><img src="fotos/20250820-0021.jpg" alt=""></figure><figure class="t"><img src="fotos/20250820-0022.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-acompanhamento-leitura">
+  <header><span class="date">22/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita · Família e comunidade</span></header>
+  <div class="txt"><h3>Colaboradores da fazenda leem com os&nbsp;estudantes</h3><p class="x">Como parte da integração entre a Fazenda Roncador e a comunidade, colaboradores da fazenda vieram à escola para acompanhar a leitura de estudantes do 1º ao 5º ano, um a um, nos corredores e nas salas.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Fluência leitora com mediação individual.</p><p class="grp"><b>Turmas</b>1º ao 5º ano</p></div>
+    <p class="who">Turmas das professoras <strong>Sandra Sousa</strong> (2º e 3º&nbsp;anos) e <strong>Ana Cláudia Melo</strong> (4º e 5º&nbsp;anos)</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250822-0021.jpg" alt=""></figure><figure class="t"><img src="fotos/20250822-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20250822-0020.jpg" alt=""></figure><figure class="t"><img src="fotos/20250822-0025.jpg" alt=""></figure><figure class="t"><img src="fotos/20250822-0026.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 8 fotos</span></footer>
+</article><article class="mod" id="m-atividades-casa">
+  <header><span class="date">26/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Família e comunidade · Leitura e escrita</span></header>
+  <div class="txt"><h3>Lição de&nbsp;casa</h3><p class="x">As professoras compartilharam fotos dos estudantes fazendo as atividades de casa: no caderno, no livro, no celular e no computador.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Estudo em casa e vínculo entre família e escola.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano · 2º e 3º anos · 4º e 5º anos</p></div>
+    <p class="who">Turmas de <strong>Ana Cláudia Melo</strong>, <strong>Sandra Sousa</strong> e <strong>Maria Velange</strong> (1º&nbsp;ano e Educação Infantil)</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250826-0073.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0074.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0079.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0081.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0083.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-abaco">
+  <header><span class="date">26/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Composição de números com o&nbsp;ábaco</h3><p class="x">Em competições em duplas e em grupos, os estudantes montaram no ábaco os números ditados ou escondidos em situações-problema, respeitando unidades, dezenas e centenas. A disputa exigiu trabalho em equipe e pensamento estratégico.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Composição e decomposição de números; valor posicional.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m1"><figure class="t"><img src="fotos/20250826-0092.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 1 foto</span></footer>
+</article><article class="mod" id="m-expedicao">
+  <header><span class="date">26/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Meio ambiente e campo · Família e comunidade</span></header>
+  <div class="txt"><h3>Expedição investigativa: A União Faz a&nbsp;Vida</h3><p class="x">Dentro do Programa A União Faz a Vida, o 2º e o 3º ano fizeram uma volta pelos arredores da escola: trilha na mata, contato com a natureza e uma parada animada na academia ao ar livre.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Observação do ambiente, investigação e cooperação.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250826-0094.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0101.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0095.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0097.jpg" alt=""></figure><figure class="t"><img src="fotos/20250826-0098.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-leitura-individual">
+  <header><span class="date">27/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Leitura individual e o telefone de&nbsp;leitura</h3><p class="x">Cada estudante leu individualmente para uma profissional da escola. Na sala, as crianças usaram um tubo curvo junto ao ouvido para escutar a própria voz enquanto liam.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Fluência leitora e escuta da própria leitura.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250827-0018.jpg" alt=""></figure><figure class="t"><img src="fotos/20250827-0020.jpg" alt=""></figure><figure class="t"><img src="fotos/20250827-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20250827-0024.jpg" alt=""></figure><figure class="t"><img src="fotos/20250827-0025.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article><article class="mod" id="m-ditado-palitos">
+  <header><span class="date">28/08/2025</span><span class="when">agosto de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Ditado com palitos e material&nbsp;dourado</h3><p class="x">A professora dizia um número e as crianças o representavam com palitos e com o material dourado, ligando o número falado à quantidade concreta e ao valor de cada algarismo.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Sistema de numeração decimal: do número falado à quantidade.</p><p class="grp"><b>Turmas</b>1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · 1º&nbsp;ano</p></div>
+  <div class="mosaic m1"><figure class="t"><img src="fotos/20250828-0008.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 1 foto</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-solidos-massinha">
+  <header><span class="date">04/09/2025</span><span class="when">setembro de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Sólidos geométricos com massinha e&nbsp;palitos</h3><p class="x">Bolinhas de massinha viraram vértices e palitos viraram arestas. Montando cubos e pirâmides, as crianças contaram faces, arestas e vértices de cada sólido.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Faces, arestas e vértices dos sólidos geométricos.</p><p class="grp"><b>Turmas</b>1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250904-0006.jpg" alt=""></figure><figure class="t"><img src="fotos/20250904-0007.jpg" alt=""></figure><figure class="t"><img src="fotos/20250904-0009.jpg" alt=""></figure><figure class="t"><img src="fotos/20250904-0011.jpg" alt=""></figure><figure class="t"><img src="fotos/20250904-0012.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 8 fotos</span></footer>
+</article><article class="mod" id="m-caminhada-civica">
+  <header><span class="date">08/09/2025</span><span class="when">setembro de 2025</span><span class="tags">Cidadania e saúde · Comemorações</span></header>
+  <div class="txt"><h3>Caminhada cívica da&nbsp;Independência</h3><p class="x">Estudantes, professores e famílias marcharam pela vila com bandeiras do Brasil e do Mato Grosso para celebrar a Pátria e reafirmar valores como respeito, liberdade, democracia e cidadania ativa.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Cidadania, símbolos nacionais e participação.</p><p class="grp"><b>Turmas</b>Todas as turmas</p></div>
+    <p class="who">Texto e registro da diretora <strong>Celijane</strong></p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20250908-0026.jpg" alt=""></figure><figure class="t"><img src="fotos/20250908-0013.jpg" alt=""></figure><figure class="t"><img src="fotos/20250908-0016.jpg" alt=""></figure><figure class="t"><img src="fotos/20250908-0019.jpg" alt=""></figure><figure class="t"><img src="fotos/20250908-0020.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-setembro-amarelo">
+  <header><span class="date">08/09/2025</span><span class="when">setembro de 2025</span><span class="tags">Cidadania e saúde</span></header>
+  <div class="txt"><h3>Setembro&nbsp;Amarelo</h3><p class="x">Ação da escola pela valorização da vida, com um painel de asas amarelas.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Valorização da vida e cuidado com o outro.</p><p class="grp"><b>Turmas</b>Todas as turmas</p></div>
+    <p class="who">Registro da diretora <strong>Celijane</strong></p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20250908-0032.jpg" alt=""></figure><figure class="t"><img src="fotos/20250908-0032-c.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article><article class="mod" id="m-carteiro">
+  <header><span class="date">12/09/2025</span><span class="when">setembro de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>O Carteiro&nbsp;Chegou</h3><p class="x">A partir do livro O Carteiro Chegou, as crianças entraram no mundo dos contos de fadas: Cinderela, João e Maria, Chapeuzinho Vermelho e João e o Pé de Feijão recebiam cartas do carteiro. Teve contação de história, faz de conta e apresentação das crianças.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Contos de fadas, gênero carta e faz de conta.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20250912-0017.jpg" alt=""></figure><figure class="t"><img src="fotos/20250912-0019.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-torta-na-cara">
+  <header><span class="date">07/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Torta na cara com desafios&nbsp;matemáticos</h3><p class="x">Cartas com desafios de frações, horas e medidas, e um prato de creme esperando quem demorasse a responder. Raciocínio rápido, muita risada e a turma inteira torcendo.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Frações, horas e medidas; cálculo mental.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º e 5º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20251007-0051.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0053.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0057.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0064.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0059.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article><article class="mod" id="m-fato-opiniao">
+  <header><span class="date">07/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Fato ou&nbsp;opinião?</h3><p class="x">Cada estudante sorteou uma frase, leu para a turma e levantou a plaquinha de fato ou de opinião. A conversa que veio depois mostrou por que algumas frases parecem fato, mas não são.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Distinção entre fato e opinião; argumentação oral.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º e 5º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20251007-0124.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0125.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0127.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0133.jpg" alt=""></figure><figure class="t"><img src="fotos/20251007-0136.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 8 fotos</span></footer>
+</article></section><section class="page"><article class="mod big" id="m-multiplicacao">
+  <header><span class="date">08/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Multiplicação em&nbsp;movimento</h3><p class="x">Jogos e dinâmicas em duplas, na mesa e no chão da sala, para aprender a multiplicação brincando.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Ideias da multiplicação e fatos básicos.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5 full"><figure class="t"><img src="fotos/20251008-0049.jpg" alt=""></figure><figure class="t"><img src="fotos/20251008-0050.jpg" alt=""></figure><figure class="t"><img src="fotos/20251008-0051.jpg" alt=""></figure><figure class="t"><img src="fotos/20251008-0052.jpg" alt=""></figure><figure class="t"><img src="fotos/20251008-0053.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article></section><section class="page"><article class="mod big" id="m-queimadas">
+  <header><span class="date">10/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Meio ambiente e campo · Cidadania e saúde</span></header>
+  <div class="txt"><h3>Queimadas e Qualidade do&nbsp;Ar</h3><p class="x">Projeto interdisciplinar do plano de ação do primeiro encontro, em seis aulas, sobre os impactos das queimadas no contexto de Querência. A turma se dividiu em três grupos, pesquisou em fontes como INPE, IBAMA, Embrapa, Fiocruz e MapBiomas, produziu slides e fez a exposição oral, seguida de debate, perguntas e autoavaliação.</p><table class="li"><tr><th>Grupo científico</th><td>Efeitos das queimadas no ar e na saúde.</td></tr><tr><th>Grupo social e histórico</th><td>Impactos sociais e econômicos ao longo da história do Brasil.</td></tr><tr><th>Grupo de soluções</th><td>Medidas de prevenção e conscientização.</td></tr><tr><th>BNCC</th><td>EM13CNT203, EM13CHS401 e EM13LP02.</td></tr></table>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Pesquisa em fontes confiáveis, comunicação oral e propostas para o território.</p><p class="grp"><b>Turmas</b>Ensino Médio</p></div>
+    <p class="who">Professor <strong>Rafael de Sousa Santos</strong> · Ensino Médio (1ª, 2ª e 3ª séries)</p></div>
+  <div class="mosaic m5 full"><figure class="t"><img src="fotos/20251010-0122.jpg" alt=""></figure><figure class="t"><img src="fotos/20251010-0121.jpg" alt=""></figure><figure class="t"><img src="fotos/20251010-0123.jpg" alt=""></figure><figure class="t"><img src="fotos/20251010-0125.jpg" alt=""></figure><figure class="t"><img src="fotos/20251010-0127.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 8 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-dia-professores-2025">
+  <header><span class="date">15/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Comemorações</span></header>
+  <div class="txt"><h3>Dia dos&nbsp;Professores</h3><p class="x">A formadora Vanuse e a Fundação Lucia e Pelerson Penido homenagearam a equipe. A mensagem da FLUPP lembrou que a Fundação nasceu do reconhecimento da potência do educador e que ser professor também é estudo, preparo e reflexão: transformar teoria em prática, dúvida em descoberta e rotina em formação.</p>
+    <div class="row one"><p class="foco"><b>Por que está aqui</b>Valorização da docência.</p></div>
+    <blockquote>“É escolher aprender todos os dias para poder ensinar melhor.”<cite>Fundação Lucia e Pelerson Penido, 15/10/2025</cite></blockquote></div>
+  <div class="mosaic m1"><figure class="t fit"><img src="fotos/20251015-0003.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 1 foto</span></footer>
+</article><article class="mod" id="m-sacola-viajante">
+  <header><span class="date">15/10/2025</span><span class="when">outubro de 2025</span><span class="tags">Educação Infantil · Leitura e escrita · Família e comunidade</span></header>
+  <div class="txt"><h3>Sacola Viajante e O Grande&nbsp;Rabanete</h3><p class="x">Uma sacola com livro e mascote passou pela casa de cada criança. Pais e mães leram junto com os filhos, e os relatos mostraram o quanto a proposta despertou o gosto pela leitura. Na escola, as crianças registraram a história em desenhos e o projeto terminou com a dramatização de O Grande Rabanete. Leonardo transformou os registros em um vídeo para a equipe.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Leitura em família, reconto e dramatização.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20251015-0017.jpg" alt=""></figure><figure class="t"><img src="fotos/20251015-0018.jpg" alt=""></figure><figure class="t"><img src="fotos/20251015-0021.jpg" alt=""></figure><figure class="t"><img src="fotos/20251015-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20251015-0023.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-cartazes">
+  <header><span class="date">13/11/2025</span><span class="when">novembro de 2025</span><span class="tags">Cidadania e saúde · Família e comunidade · Leitura e escrita</span></header>
+  <div class="txt"><h3>Cartazes de campanha com as&nbsp;famílias</h3><p class="x">Depois de estudar em sala o gênero cartaz de campanha, os estudantes do 2º e do 3º ano produziram cartazes com as famílias sobre meio ambiente, racismo, desmatamento e reciclagem, e apresentaram cada mensagem para os colegas.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Gênero cartaz de campanha: argumento, imagem e mensagem.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20251113-0010.jpg" alt=""></figure><figure class="t"><img src="fotos/20251113-0011.jpg" alt=""></figure><figure class="t"><img src="fotos/20251113-0009.jpg" alt=""></figure><figure class="t"><img src="fotos/20251113-0012.jpg" alt=""></figure><figure class="t"><img src="fotos/20251113-0013.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article><article class="mod" id="m-opa">
+  <header><span class="date">24/11/2025</span><span class="when">novembro de 2025</span><span class="tags">Meio ambiente e campo · Família e comunidade</span></header>
+  <div class="txt"><h3>OPA: o profissional do&nbsp;amanhã</h3><p class="x">O projeto OPA apresenta aos estudantes as áreas de trabalho da Fazenda Roncador, com aulas teóricas e práticas. Na etapa da pecuária, a turma visitou o Retiro Darro para estudar a cria, a recria e a engorda: observou o manejo dos bezerros, a alimentação depois da desmama e o preparo para o ganho de peso, sempre com foco no bem-estar animal e na sustentabilidade.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Ciclo da pecuária de corte, bem-estar animal e profissões do campo.</p><p class="grp"><b>Turmas</b>8º e 9º anos</p></div>
+    <p class="who">Professora <strong>Iaçanã</strong>, com a veterinária <strong>Débora</strong> e a zootecnista <strong>Lusiane</strong> · 8º e 9º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20251124-0067.jpg" alt=""></figure><figure class="t"><img src="fotos/20251124-0065.jpg" alt=""></figure><figure class="t"><img src="fotos/20251124-0066.jpg" alt=""></figure><figure class="t"><img src="fotos/20251124-0064.jpg" alt=""></figure><figure class="t"><img src="fotos/20251124-0068.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-leitura-represa">
+  <header><span class="date">01/04/2026</span><span class="when">abril de 2026</span><span class="tags">Leitura e escrita · Meio ambiente e campo</span></header>
+  <div class="txt"><h3>Leitura deleite na beira da&nbsp;represa</h3><p class="x">Em roda, sentindo a brisa e ouvindo a água, as crianças ouviram uma história que despertou curiosidade, risadas e olhares atentos. A leitura deleite saiu da sala e foi para a beira da represa.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Leitura deleite e prazer de ouvir histórias.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20260401-0037.jpg" alt=""></figure><figure class="t"><img src="fotos/20260401-0038.jpg" alt=""></figure><figure class="t"><img src="fotos/20260401-0039.jpg" alt=""></figure><figure class="t"><img src="fotos/20260401-0040.jpg" alt=""></figure><figure class="t"><img src="fotos/20260401-0035.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 6 fotos</span></footer>
+</article><article class="mod" id="m-receita">
+  <header><span class="date">17/04/2026</span><span class="when">abril de 2026</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>O gênero textual&nbsp;receita</h3><p class="x">Durante a semana escolar, as crianças estudaram o gênero receita na prática: leram ingredientes e modo de preparo e fizeram a receita em sala.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Gênero receita: ingredientes, modo de preparo e sequência de ações.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m3"><figure class="t"><img src="fotos/20260417-0100.jpg" alt=""></figure><figure class="t"><img src="fotos/20260417-0102.jpg" alt=""></figure><figure class="t"><img src="fotos/20260417-0099.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 3 fotos</span></footer>
+</article></section><section class="page"><article class="mod big" id="m-dia-professores-2026">
+  <header><span class="date">15/10/2026</span><span class="when">outubro de 2026</span><span class="tags">Comemorações</span></header>
+  <div class="txt"><h3>Dia dos Professores&nbsp;2026</h3><p class="x">Abadia Cunha chegou à equipe FLUPP e assinou com Vanuse a homenagem aos professores. Vanuse escreveu uma carta à equipe da escola, e a Fundação publicou um vídeo com depoimentos de quem vive a docência. Na carta, Vanuse lembrou que ser professor é conviver com a esperança sem ter garantias e desejou que a vida profissional não roube da equipe a alegria de viver.</p>
+    <div class="row one"><p class="foco"><b>Por que está aqui</b>Valorização da docência.</p></div>
+    <blockquote>“A educação é um ato de amor, por isso, um ato de coragem.”<cite>Paulo Freire, citado por Vanuse Ribeiro</cite></blockquote></div>
+  <div class="mosaic m2 full"><figure class="t fit"><img src="fotos/20261015-0025.jpg" alt=""></figure><figure class="t fit"><img src="fotos/20261015-0026.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article></section><section class="page"><article class="mod big" id="m-uniao-familias">
+  <header><span class="date">16/10/2026</span><span class="when">outubro de 2026</span><span class="tags">Família e comunidade · Leitura e escrita</span></header>
+  <div class="txt"><h3>A União Faz a Vida chega às&nbsp;famílias</h3><p class="x">Os estudantes do 2º e do 3º ano levaram para casa as pastas do Programa A União Faz a Vida e voltaram com lembranças e atividades feitas em família. Em sala, cada um apresentou a sua pasta, e a professora Sandra agradeceu às famílias pela parceria.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Vínculo entre família e escola e registro de memórias.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p><blockquote>“Quando escola e família caminham de mãos dadas, plantamos sementes de amor, união e aprendizagem.”<cite>Sandra Sousa, outubro de 2026</cite></blockquote></div>
+  <div class="mosaic m5 full"><figure class="t"><img src="fotos/20261016-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20261016-0018.jpg" alt=""></figure><figure class="t"><img src="fotos/20261016-0023.jpg" alt=""></figure><figure class="t"><img src="fotos/20261016-0019.jpg" alt=""></figure><figure class="t"><img src="fotos/20261016-0020.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 10 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-pea-campo-limpo">
+  <header><span class="date">04/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Meio ambiente e campo</span></header>
+  <div class="txt"><h3>PEA Campo Limpo: resíduos&nbsp;sólidos</h3><p class="x">No projeto PEA Campo Limpo, o tema do ano foi “Resíduos sólidos: responsabilidade compartilhada”. O 4º e o 5º ano fizeram atividades lúdicas em grupo, produziram texto narrativo, cartaz e desenhos. No mesmo período, a turma acessou as plataformas Aprende Brasil e Sondar+.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Resíduos sólidos e responsabilidade compartilhada; texto narrativo e cartaz.</p><p class="grp"><b>Turmas</b>4º e 5º anos</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º e 5º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20261104-0029.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0032.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0033.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0035.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0038.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 8 fotos</span></footer>
+</article><article class="mod" id="m-divisao">
+  <header><span class="date">04/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Aprendendo a&nbsp;divisão</h3><p class="x">Com cartelas de bolinhas e o caderno ao lado, o 4º ano distribuiu quantidades em grupos iguais e registrou cada divisão.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Ideia de repartir em partes iguais e registro da divisão.</p><p class="grp"><b>Turmas</b>4º ano</p></div>
+    <p class="who">Professora <strong>Ana Cláudia Melo</strong> · 4º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20261104-0044.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0045.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0046.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0047.jpg" alt=""></figure><figure class="t"><img src="fotos/20261104-0048.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 5 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-fabrica-textos">
+  <header><span class="date">05/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Fábrica de&nbsp;Textos</h3><p class="x">Com fichas de palavras, imagens e temas sobre a mesa, os estudantes do 2º e do 3º ano montaram as próprias histórias: escolheram as fichas, organizaram as ideias e escreveram pequenos textos no caderno.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Produção de pequenos textos narrativos a partir de palavras, imagens e temas.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m3"><figure class="t"><img src="fotos/20261105-0020.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0019.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0021.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 3 fotos</span></footer>
+</article><article class="mod" id="m-sacola-operacoes">
+  <header><span class="date">05/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Matemática na prática</span></header>
+  <div class="txt"><h3>Sacola das Operações e Caixa de&nbsp;Subtração</h3><p class="x">Dois jogos para o cálculo mental. Na Sacola das Operações, a turma girou as roletas e resolveu as operações sorteadas no tabuleiro. Na Caixa de Subtração, cada estudante retirou um cartão, resolveu a conta e registrou o resultado no caderno.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Cálculo mental com adição e subtração; registro das operações.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20261105-0024.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0023.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0025.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0026.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0027.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-cantinho-leitura">
+  <header><span class="date">05/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Leitura e escrita</span></header>
+  <div class="txt"><h3>Cantinho da&nbsp;Leitura</h3><p class="x">A sala ganhou um Cantinho da Leitura, com estante de livros, tapete e almofadas para a leitura em roda. No mesmo dia, a professora compartilhou um registro da turma reunida.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Ambiente de leitura e gosto por ler.</p><p class="grp"><b>Turmas</b>2º e 3º anos</p></div>
+    <p class="who">Professora <strong>Sandra Sousa</strong> · 2º e 3º&nbsp;anos</p></div>
+  <div class="mosaic m2"><figure class="t"><img src="fotos/20261105-0033.jpg" alt=""></figure><figure class="t"><img src="fotos/20261105-0032.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 2 fotos</span></footer>
+</article><article class="mod" id="m-quantos-sao">
+  <header><span class="date">07/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Educação Infantil · Matemática na prática</span></header>
+  <div class="txt"><h3>Quantos são? Contagem no&nbsp;quadro</h3><p class="x">No quadro, cada criança contou os desenhos de um grupo e colou ao lado a ficha com o número correspondente, consultando a reta numérica de 0 a 31 no alto do quadro.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Contagem e correspondência entre quantidade e numeral.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20261107-0012.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0015.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0016.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0013.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0014.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 9 fotos</span></footer>
+</article></section><section class="page two"><article class="mod" id="m-parlenda">
+  <header><span class="date">07/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Educação Infantil · Leitura e escrita</span></header>
+  <div class="txt"><h3>Parlenda, música e&nbsp;dramatização</h3><p class="x">Com máscaras de animais feitas para a atividade, as crianças cantaram, recitaram a parlenda e dramatizaram a história, exercitando a memória, a expressão corporal e a participação.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Oralidade, memória e expressão corporal com parlendas e músicas.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m3"><figure class="t"><img src="fotos/20261107-0021.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0022.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0023.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 3 fotos</span></footer>
+</article><article class="mod" id="m-letras-quadro">
+  <header><span class="date">07/11/2026</span><span class="when">novembro de 2026</span><span class="tags">Educação Infantil · Leitura e escrita</span></header>
+  <div class="txt"><h3>Que letra é&nbsp;essa?</h3><p class="x">Fichas com imagens presas no quadro e letras soltas na mão: cada criança identificou a letra inicial da palavra e a colocou no lugar certo, falando o nome da figura em voz alta.</p>
+    <div class="row"><p class="foco"><b>Foco de aprendizagem</b>Reconhecimento das letras do alfabeto e relação entre letra inicial e palavra.</p><p class="grp"><b>Turmas</b>Ed. Infantil · 1º ano</p></div>
+    <p class="who">Professora <strong>Maria Velange</strong> · Educação Infantil e 1º&nbsp;ano</p></div>
+  <div class="mosaic m5"><figure class="t"><img src="fotos/20261107-0024.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0025.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0026.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0027.jpg" alt=""></figure><figure class="t"><img src="fotos/20261107-0028.jpg" alt=""></figure></div>
+  <footer><span class="more">No portfólio online: 7 fotos</span></footer>
+</article></section>
+
+<section class="page flow">
+<span class="mono kick">06 · Resultados e próximos passos</span><h2 class="h">De maio a setembro de 2026</h2><div class="rule"></div>
+<p class="lead-p">Comparação feita pela FLUPP entre a avaliação de maio e os resultados de setembro dos Anos Iniciais, em percentual de acertos. Dos 8 resultados comparáveis, 6 melhoraram; a Matemática avançou em todos os anos, e a escola ficou acima da referência municipal em 8 dos 10 indicadores. As exceções são a Matemática do 3º ano (1 ponto abaixo) e a Língua Portuguesa do 5º ano (7 pontos abaixo).</p>
+<div class="results"><div class="ry"><h4>1º ano</h4><div class="rb"><span class="rl">Língua Portuguesa</span><span class="rt"><i class="now up" style="width:85%"></i><u style="left:74%"></u></span><b class="up">85% <small>(sem maio)</small></b></div><div class="rb"><span class="rl">Matemática</span><span class="rt"><i class="now up" style="width:83%"></i><u style="left:78%"></u></span><b class="up">83% <small>(sem maio)</small></b></div></div><div class="ry"><h4>2º ano</h4><div class="rb"><span class="rl">Língua Portuguesa</span><span class="rt"><i class="was" style="width:75%"></i><i class="now up" style="width:82%"></i><u style="left:71%"></u></span><b class="up">75% › 82% <small>(+7)</small></b></div><div class="rb"><span class="rl">Matemática</span><span class="rt"><i class="was" style="width:66%"></i><i class="now up" style="width:87%"></i><u style="left:67%"></u></span><b class="up">66% › 87% <small>(+21)</small></b></div></div><div class="ry"><h4>3º ano</h4><div class="rb"><span class="rl">Língua Portuguesa</span><span class="rt"><i class="was" style="width:40%"></i><i class="now up" style="width:80%"></i><u style="left:70%"></u></span><b class="up">40% › 80% <small>(+40)</small></b></div><div class="rb"><span class="rl">Matemática</span><span class="rt"><i class="was" style="width:55%"></i><i class="now up" style="width:67%"></i><u style="left:68%"></u></span><b class="up">55% › 67% <small>(+12)</small></b></div></div><div class="ry"><h4>4º ano</h4><div class="rb"><span class="rl">Língua Portuguesa</span><span class="rt"><i class="was" style="width:87%"></i><i class="now down" style="width:83%"></i><u style="left:68%"></u></span><b class="down">87% › 83% <small>(-4)</small></b></div><div class="rb"><span class="rl">Matemática</span><span class="rt"><i class="was" style="width:62%"></i><i class="now up" style="width:86%"></i><u style="left:63%"></u></span><b class="up">62% › 86% <small>(+24)</small></b></div></div><div class="ry"><h4>5º ano</h4><div class="rb"><span class="rl">Língua Portuguesa</span><span class="rt"><i class="was" style="width:85%"></i><i class="now down" style="width:57%"></i><u style="left:64%"></u></span><b class="down">85% › 57% <small>(-28)</small></b></div><div class="rb"><span class="rl">Matemática</span><span class="rt"><i class="was" style="width:57%"></i><i class="now up" style="width:67%"></i><u style="left:63%"></u></span><b class="up">57% › 67% <small>(+10)</small></b></div></div><p class="legend"><i class="was"></i>maio/2026 <i class="now up"></i>set/2026, avanço <i class="now down"></i>set/2026, recuo <u></u>referência do município</p></div>
+<h4 class="mini" style="margin-top:5mm">Plano para o 5º ano em Língua Portuguesa até o fim do ano</h4>
+<table class="plan"><tr><th>Encaminhamento</th><th>Responsável</th><th>Quando</th><th>Evidência esperada</th></tr>
+<tr><td><b>Analisar item a item</b> a avaliação atual e localizar as aprendizagens da queda de 85% para 57%.</td><td>Ana Cláudia Melo (5º ano), com Vanuse Ribeiro</td><td>Antes de novas atividades</td><td>Lista dos itens com menor acerto</td></tr>
+<tr><td><b>Cruzar com o Plano de Intervenção</b>: D025 (efeitos de sentido da pontuação), D022 (sentido de palavra ou expressão), D030 (elementos da narrativa), D037 (coesão entre partes do texto) e D103 (marcas do locutor e do interlocutor).</td><td>Ana Cláudia Melo (5º ano)</td><td>Logo após a análise item a item</td><td>Quadro com as 5 habilidades e o acerto de cada uma</td></tr>
+<tr><td><b>Pontuação e sentido</b>: retomar a atividade do Plano “O que a pontuação muda?”, com a mesma frase em pontuações diferentes, leitura dramatizada e reescrita.</td><td>Ana Cláudia Melo (5º ano)</td><td>Primeira semana de intervenção</td><td>Reescritas dos estudantes</td></tr>
+<tr><td><b>Voltar ao texto</b>: textos curtos e mediação intencional (pistas, justificativas, quem fala e para quem).</td><td>Ana Cláudia Melo (5º ano)</td><td>2 vezes por semana, no horário regular</td><td>Respostas justificadas com trechos do texto</td></tr>
+<tr><td><b>Grupos temporários</b> formados pelos erros observados, com apoios diferentes para cada nível.</td><td>Ana Cláudia Melo (5º ano)</td><td>Após a análise</td><td>Registro dos grupos e dos apoios</td></tr>
+<tr><td><b>Verificações curtas</b>: poucos itens para ver quem aprendeu e que mediação mudar.</td><td>Ana Cláudia Melo, com a FLUPP</td><td>A cada 1 ou 2 semanas</td><td>Percentual de acerto por habilidade</td></tr>
+</table>
+</section>
+
+<section class="page flow">
+<span class="mono kick">07 · Quem fez</span><h2 class="h">Pessoas e parceiros citados nos&nbsp;registros</h2><div class="rule"></div>
+<div class="people"><div class="pg"><h4>Equipe da escola</h4><ul><li><b>Celijane</b><span>Diretora; criou o grupo de registros</span></li><li><b>Sandra Sousa</b><span>Professora do 2º e do 3º ano</span></li><li><b>Ana Cláudia Melo</b><span>Professora do 4º e do 5º ano</span></li><li><b>Maria Velange</b><span>Professora do Pré 1, Pré 2 e 1º ano</span></li><li><b>Rafael de Sousa Santos</b><span>Anos Finais e Ensino Médio; projeto Queimadas e Qualidade do Ar</span></li><li><b>Iaçanã</b><span>Anos Finais e Ensino Médio; projeto OPA</span></li><li><b>Douglas</b><span>Anos Finais e Ensino Médio</span></li><li><b>Andreia</b><span>Relato com a professora Maria no encontro de outubro de 2025</span></li></ul></div><div class="pg"><h4>Apoio e registro</h4><ul><li><b>Pedro</b><span>Apoio com fotos e vídeos (2026)</span></li></ul></div><div class="pg"><h4>FLUPP</h4><ul><li><b>Vanuse Ribeiro</b><span>Formadora</span></li><li><b>Leonardo Dantas</b><span>Formador; portfólio, site e vídeos</span></li><li><b>Silvia</b><span>Fundação Lucia e Pelerson Penido</span></li><li><b>Abadia Cunha</b><span>Equipe FLUPP (2026)</span></li><li><b>Fundação Lucia e Pelerson Penido</b><span>Formação continuada e acompanhamento pedagógico</span></li></ul></div><div class="pg"><h4>Parceiros</h4><ul><li><b>Fazenda Roncador</b><span>Mercadinho da vila, colaboradores na leitura e projeto OPA</span></li><li><b>Retiro Darro</b><span>Visita de campo do projeto OPA</span></li><li><b>Débora</b><span>Veterinária; visita ao Retiro Darro</span></li><li><b>Lusiane</b><span>Zootecnista; visita ao Retiro Darro</span></li><li><b>Programa A União Faz a Vida</b><span>Projetos com as turmas e as famílias</span></li></ul></div><div class="pg"><h4>Poder público e rede</h4><ul><li><b>Secretaria Municipal de Educação, Desporto, Lazer e Cultura</b><span>Avaliação diagnóstica e Feira do Conhecimento</span></li><li><b>Seduc-MT</b><span>Parceira na Feira do Conhecimento</span></li><li><b>INES</b><span>Materiais de alfabetização de crianças surdas</span></li><li><b>CAEd</b><span>Modelos de avaliação da fluência leitora</span></li></ul></div></div>
+<div class="endmosaic"><img src="fotos/20250818-0058.jpg" alt=""><img src="fotos/20251007-0092.jpg" alt=""><img src="fotos/20261016-0036.jpg" alt=""><img src="fotos/20250818-0113.jpg" alt=""></div>
+</section>
+
+<section class="page flow">
+<span class="mono kick">08 · Para usar na formação</span><h2 class="h">Do registro à próxima aula</h2><div class="rule"></div>
+<p class="lead-p narrow">Use este portfólio como material de estudo no próximo encontro. Responda individualmente e depois compartilhe com o seu grupo.</p>
+<ol class="qs">
+<li><span><b>Escolha uma prática</b> deste portfólio que você quer experimentar. Que adaptação a sua turma multisseriada pede?</span></li>
+<li><span><b>Observe as fotos</b> de uma ação sua. Que evidência de aprendizagem elas mostram? O que o estudante já sabe fazer?</span></li>
+<li><span><b>Compare o foco de aprendizagem</b> de três ações suas com o que você planejou na época. O que coincide? O que você escreveria diferente?</span></li>
+<li><span><b>Retome os resultados do 5º ano</b> em Língua Portuguesa. Que habilidade sua turma precisa ver de novo, e com que atividade?</span></li>
+<li><span><b>Identifique o que deu certo</b> na Matemática do 2º e do 4º ano. Que estratégia pode ir para outras turmas?</span></li>
+</ol>
+<div class="ficha"><h4>Ficha de registro da próxima ação</h4><p class="note">Preencha antes e depois da aula e envie com as fotos no grupo.</p>
+<table><tr><th>Data e turma</th><td></td></tr><tr><th>Foco de aprendizagem</th><td></td></tr><tr><th>O que vou ensinar</th><td></td></tr><tr><th>Por que vou ensinar</th><td></td></tr><tr><th>Como vou ensinar</th><td></td></tr><tr><th>Que apoios vou oferecer</th><td></td></tr><tr><th>Que evidência mostrará a aprendizagem</th><td></td></tr><tr><th>Como foi e qual o próximo passo</th><td></td></tr></table></div>
+</section>
+
+<section class="page flow end">
+<span class="mono kick">09 · Vozes, fontes e ficha técnica</span><h2 class="h">O que foi dito ao longo do caminho</h2><div class="rule"></div>
+<div class="voices"><figure><p>“Vocês merecem ser destacados e reconhecidos demais pelo trabalho que realizam.”</p><figcaption><b>Vanuse Ribeiro</b> · agosto de 2025</figcaption></figure><figure><p>“Foi uma experiência rica e de grande aprendizado, em que teoria e prática se uniram.”</p><figcaption><b>Sandra Sousa</b> · sobre o Mercadinho da Vila, agosto de 2025</figcaption></figure><figure><p>“Quantas atividades inspiradoras… O nosso portfólio está ficando formidável.”</p><figcaption><b>Sandra Sousa</b> · outubro de 2025</figcaption></figure><figure><p>“Só ganhamos com a chegada de vocês.”</p><figcaption><b>Celijane</b> · dezembro de 2025</figcaption></figure></div>
+<span class="mono kick" style="margin-top:6mm;display:block">Na rede</span><h2 class="h s">Site e portfólio da escola</h2>
+<table class="press"><tr><th>Até 2025</th><td>Site antigo da escola: escolaluciapenido.wordpress.com<br><span>https://escolaluciapenido.wordpress.com/</span></td></tr><tr><th>2025</th><td>Portfólio da escola no Sway<br><span>https://sway.cloud.microsoft/5vtwjFsOpASnCeqj</span></td></tr><tr><th>04/09/2025</th><td>Site da escola: escolaluciamarcondes.site<br><span>https://www.escolaluciamarcondes.site/</span></td></tr><tr><th>15/10/2026</th><td>Dia dos Professores · vídeo da FLUPP no Instagram<br><span>https://www.instagram.com/reel/Degv6LHs6ZV/</span></td></tr></table>
+<div class="credits"><img src="logo_flupp_g.png" alt="FLUPP">
+<p><b>Ficha técnica.</b> Acompanhamento pedagógico: Fundação Lucia e Pelerson Penido (FLUPP), formadores Vanuse Ribeiro e Leonardo Dantas. Registros: equipe da EMEB Professora Lúcia Marcondes Machado Penido. Apoio com fotos e vídeos em 2026: Pedro.</p>
+<p><b>Fonte.</b> Grupo “Vivências e Descobertas na Escola”, de 13/08/2025 a 29/11/2026. O foco de aprendizagem de cada ação é uma síntese pedagógica feita a partir dos registros das professoras.</p>
+<p><b>Uso de imagem.</b> Fotos de crianças e adolescentes publicadas para fins pedagógicos e institucionais. Confira as autorizações de uso de imagem antes de divulgar fora da rede escolar.</p>
+<p><b>Versão.</b> 29 de novembro de 2026. A versão online deste portfólio, com todas as fotos ampliáveis, acompanha este PDF.</p></div>
+</section>
+</body></html>
