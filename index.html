@@ -562,7 +562,7 @@ html,body{overflow-x:clip}
       <h2>Feira do Conhecimento</h2>
       <p class="intro">A noite em que a escola mostrou à comunidade o que aprendeu no ano. Abra a cortina e escolha um projeto para ver quem fez e como foi.</p>
       <div class="stage" id="stage">
-        <img src="fotos/20251124-0067.jpg" alt="Estudantes do projeto OPA com a equipe técnica no Retiro Darro, com o gado ao fundo">
+        <img src="20251124-0067.jpg" alt="Estudantes do projeto OPA com a equipe técnica no Retiro Darro, com o gado ao fundo">
         <div class="curtain l"></div><div class="curtain r"></div>
         <button class="open-btn" id="openStage">Abrir a cortina</button>
       </div>
@@ -761,7 +761,7 @@ chips.innerHTML = `<i class="chip-ind" aria-hidden="true"></i><button class="chi
   `<span class="sep"></span><a class="jump" href="#linha">Linha do tempo</a><a class="jump" href="#pessoas">Pessoas</a>`;
 
 document.getElementById("projects").innerHTML = PROJECTS.map(([t,x,id,img]) =>
-  `<a class="proj" href="#${id}"><img src="fotos/${img}.jpg" alt="" loading="lazy" style="object-position:${PH[img] ? PH[img][1] + "% " + PH[img][2] + "%" : "50% 35%"}"><div><span class="mono">${E.filter(e=>e.id===id)[0] ? fmt(E.find(e=>e.id===id).d) : ""}</span><h3>${t}</h3><p>${x}</p></div></a>`).join("") +
+  `<a class="proj" href="#${id}"><img src="${img}.jpg" alt="" loading="lazy" style="object-position:${PH[img] ? PH[img][1] + "% " + PH[img][2] + "%" : "50% 35%"}"><div><span class="mono">${E.filter(e=>e.id===id)[0] ? fmt(E.find(e=>e.id===id).d) : ""}</span><h3>${t}</h3><p>${x}</p></div></a>`).join("") +
   `<a class="proj cta" href="#linha"><div><span class="mono">${E.length} momentos</span><h3>Ver a linha do tempo completa</h3><p>Todos os registros de agosto de 2025 a novembro de 2026, mês a mês.</p><b aria-hidden="true">→</b></div></a>`;
 
 const YEAR_INTRO = {"2025": "O primeiro ano do grupo: as professoras começam a registrar cada aula, a escola ganha vídeo, site e portfólio, e a Feira do Conhecimento fecha o ano.", "2026": "O segundo ano: avaliação diagnóstica, Plano de Intervenção, resultados acima do município em 8 de 10 indicadores e A União Faz a Vida dentro das casas."};
@@ -777,7 +777,7 @@ for (const e of E) {
     gallery.push({id, cap:`${e.t} · ${fmt(e.d)}`}); const gi = gallery.length-1;
     if (k >= MAXP) return "";
     const more = k === MAXP-1 && ps.length > MAXP ? ps.length - MAXP : 0, p = PH[id] || [1.333,50,35];
-    return `<button class="ph${more?" more":""}" data-i="${more ? gi+1 : gi}" style="--ar:${p[0]};--i:${k}"${more?` data-more="+${more}"`:""} aria-label="${more ? `Ver mais ${more} fotos` : "Ampliar foto"}: ${esc(e.t)}"><img src="fotos/${id}.jpg" alt="${esc(e.t)}" loading="lazy" style="object-position:${p[1]}% ${p[2]}%">${k===0 && curt ? '<span class="pc l"></span><span class="pc r"></span>' : ""}</button>`;
+    return `<button class="ph${more?" more":""}" data-i="${more ? gi+1 : gi}" style="--ar:${p[0]};--i:${k}"${more?` data-more="+${more}"`:""} aria-label="${more ? `Ver mais ${more} fotos` : "Ampliar foto"}: ${esc(e.t)}"><img src="${id}.jpg" alt="${esc(e.t)}" loading="lazy" style="object-position:${p[1]}% ${p[2]}%">${k===0 && curt ? '<span class="pc l"></span><span class="pc r"></span>' : ""}</button>`;
   }).join("");
   const vids = (e.v||[]).map(([id,cap]) => `<figure class="vid" style="--ar:${VAR[id]||1.778}"><video controls preload="none" playsinline poster="videos/${id}.jpg" src="videos/${id}.mp4"></video><figcaption title="${esc(cap)}">${cap}</figcaption></figure>`).join("");
   const list = e.li ? `<ul class="list">${e.li.map(([a,b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("")}</ul>` : "";
@@ -842,8 +842,8 @@ chips.addEventListener("click", ev => {
 const lb = document.getElementById("lb"), lbi = document.getElementById("lbi"), lbc = document.getElementById("lbc");
 let cur = 0, last = null;
 function show(i, dir){
-  cur = (i + gallery.length) % gallery.length; lbi.src = `fotos/${gallery[cur].id}.jpg`; lbi.alt = gallery[cur].cap; lbc.textContent = gallery[cur].cap;
-  [cur+1, cur-1].forEach(k => { const im = new Image(); im.src = `fotos/${gallery[(k + gallery.length) % gallery.length].id}.jpg`; });
+  cur = (i + gallery.length) % gallery.length; lbi.src = `${gallery[cur].id}.jpg`; lbi.alt = gallery[cur].cap; lbc.textContent = gallery[cur].cap;
+  [cur+1, cur-1].forEach(k => { const im = new Image(); im.src = `${gallery[(k + gallery.length) % gallery.length].id}.jpg`; });
   if (dir && !matchMedia("(prefers-reduced-motion: reduce)").matches) lbi.animate([{opacity:.25, transform:`translateX(${dir*28}px)`},{opacity:1, transform:"none"}], {duration:240, easing:"cubic-bezier(.2,.8,.2,1)"});
 }
 document.getElementById("timeline").addEventListener("click", ev => {
@@ -889,7 +889,7 @@ const reel = document.getElementById("reel"), segs = document.getElementById("se
 const hCap = document.getElementById("reelcap"), hNum = document.getElementById("reelnum"), hLink = document.getElementById("reellink"), hBox = document.getElementById("reelcapbox");
 const hPos = id => PH[id] ? `${PH[id][1]}% ${PH[id][2]}%` : "50% 35%";
 REEL.forEach(([id, t], i) => {
-  const im = new Image(); im.src = `fotos/${id}.jpg`; im.alt = t; im.style.objectPosition = hPos(id); im.style.transformOrigin = hPos(id);
+  const im = new Image(); im.src = `${id}.jpg`; im.alt = t; im.style.objectPosition = hPos(id); im.style.transformOrigin = hPos(id);
   if (i === 0) im.className = "on"; reel.insertBefore(im, segs);
   segs.insertAdjacentHTML("beforeend", `<button aria-label="Foto ${i+1} de ${REEL.length}: ${t}"><i></i></button>`);
 });
@@ -994,8 +994,8 @@ program.innerHTML = ACTS.map((a,i) => `<button class="act" data-i="${i}" aria-pr
 function showAct(i){
   const a = ACTS[i];
   program.querySelectorAll(".act").forEach((b,n) => b.setAttribute("aria-pressed", String(n===i)));
-  const media = !a[5] ? `<img src="fotos/20251123-0024.jpg" alt="Cartaz da Feira do Conhecimento">`
-    : a[5][0] === "img" ? `<img src="fotos/${a[5][1]}.jpg" alt="${a[3]}">`
+  const media = !a[5] ? `<img src="20251123-0024.jpg" alt="Cartaz da Feira do Conhecimento">`
+    : a[5][0] === "img" ? `<img src="${a[5][1]}.jpg" alt="${a[3]}">`
     : `<video controls playsinline preload="none" poster="videos/${a[5][1]}.jpg" src="videos/${a[5][1]}.mp4"></video>`;
   detail.innerHTML = `<div>${media}</div><div><small class="mono" style="color:var(--ipe)">${a[0]} · ${a[1]}</small><h3>${a[3]}</h3><p>${a[4]}</p><p><b>Responsável:</b> ${a[2]}</p></div>`;
   if (!reduce && showAct.ready) detail.animate([{opacity:0, transform:"translateY(6px)"},{opacity:1, transform:"none"}], {duration:260, easing:"ease-out"});
